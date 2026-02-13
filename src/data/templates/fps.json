@@ -34,7 +34,7 @@
                     "order": 2,
                     "description": "What is the game's core idea and unique selling point (USP)?",
                     "suggestedAnswers": [
-                        "The biggest difference that sets our game apart from competitors..."
+                        "The biggest difference that sets our game apart from competitors is..."
                     ],
                     "isExpanded": false,
                     "content": "",
@@ -51,7 +51,10 @@
             "level": 1,
             "order": 2,
             "description": "Define the game's overall genre, platform, and target audience.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "A fast-paced arena shooter emphasizing verticality.",
+                "A tactical 5v5 shooter with objective-based gameplay."
+            ],
             "children": [
                 {
                     "id": "8718e4d9-b9b1-450d-8bf1-7dbb062958fc",
@@ -60,10 +63,11 @@
                     "order": 1,
                     "description": "What are your game's main and sub-genres?",
                     "suggestedAnswers": [
-                        "Action RPG",
-                        "Turn-Based RPG",
-                        "MMORPG",
-                        "Tactical RPG"
+                        "Tactical Shooter",
+                        "Battle Royale",
+                        "Arena Shooter",
+                        "Looter Shooter",
+                        "Survival FPS"
                     ],
                     "isExpanded": false,
                     "content": "",
@@ -76,7 +80,7 @@
                     "order": 2,
                     "description": "Which platforms will the game release on?",
                     "suggestedAnswers": [
-                        "PC (Steam)",
+                        "PC (Steam / Epic Games)",
                         "PlayStation 5",
                         "Xbox Series X/S",
                         "Nintendo Switch",
@@ -93,9 +97,9 @@
                     "order": 3,
                     "description": "Who will play your game? Age range and player profile.",
                     "suggestedAnswers": [
-                        "Hardcore RPG fans (ages 18–35)",
-                        "Casual oyuncular (12+)",
-                        "JRPG enthusiasts"
+                        "Hardcore FPS players (ages 18–35)",
+                        "Casual players (12+)",
+                        "Competitive e-sports enthusiasts"
                     ],
                     "isExpanded": false,
                     "content": "",
@@ -107,6 +111,10 @@
                     "level": 2,
                     "order": 4,
                     "description": "Describe the player's experience in a typical session.",
+                    "suggestedAnswers": [
+                        "Lobby -> Matchmaking -> Combat -> Result Screen",
+                        "Mission Briefing -> Infiltration -> Extraction -> Base Management"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -122,7 +130,10 @@
             "level": 1,
             "order": 3,
             "description": "Detail the game's story world, characters, and narrative flow.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Environmental storytelling via audio logs.",
+                "Cinematic cutscenes between missions."
+            ],
             "children": [
                 {
                     "id": "449a7293-6c61-4d94-b177-30f1f8b6616d",
@@ -143,16 +154,26 @@
                     "level": 2,
                     "order": 2,
                     "description": "The beginning, development, and ending of the main story arc.",
+                    "suggestedAnswers": [
+                        "Act 1: The Outbreak",
+                        "Act 2: The Resistance",
+                        "Act 3: The Final Stand"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
                 },
                 {
                     "id": "cc2febe1-7cc2-4cfe-acd7-22304348e0f2",
-                    "title": "Karakterler",
+                    "title": "Characters",
                     "level": 2,
                     "order": 3,
                     "description": "Detailed profiles of main and supporting characters.",
+                    "suggestedAnswers": [
+                        "Protagonist (Silent or Voiced)",
+                        "The Antagonist (Enemy Leader)",
+                        "Squadmates / Specialists"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -163,6 +184,11 @@
                     "level": 2,
                     "order": 4,
                     "description": "Structure and examples of optional quests.",
+                    "suggestedAnswers": [
+                        "Daily / Weekly Challenges",
+                        "Weapon Mastery Tasks",
+                        "Hidden Intel Collection"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -178,7 +204,11 @@
             "level": 1,
             "order": 4,
             "description": "Detail the game's core mechanics and player interactions.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "First-person perspective",
+                "Physics-based interactions",
+                "Destructible environments"
+            ],
             "children": [
                 {
                     "id": "d52bb43d-b9dd-42f3-9509-b825fc182a11",
@@ -187,10 +217,10 @@
                     "order": 1,
                     "description": "The core mechanics the player will use constantly.",
                     "suggestedAnswers": [
-                        "Combat system",
-                        "Exploration",
-                        "Puzzle solving",
-                        "Dialogue & choices"
+                        "Shooting & Aiming (ADS)",
+                        "Movement (Sprint, Crouch, Slide)",
+                        "Reloading & Weapon Switching",
+                        "Health & Armor Systems"
                     ],
                     "isExpanded": false,
                     "content": "",
@@ -202,6 +232,12 @@
                     "level": 2,
                     "order": 2,
                     "description": "Detailed explanation of how combat works.",
+                    "suggestedAnswers": [
+                        "Recoil Control Patterns",
+                        "Ballistics vs Hitscan",
+                        "Melee Takedowns",
+                        "Grenade Trajectories"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -212,6 +248,12 @@
                     "level": 2,
                     "order": 3,
                     "description": "Leveling up, experience points, skill trees.",
+                    "suggestedAnswers": [
+                        "Account Leveling",
+                        "Weapon Attachments Unlock",
+                        "Character Perks / Skill Trees",
+                        "Battle Pass Ranks"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -222,6 +264,12 @@
                     "level": 2,
                     "order": 4,
                     "description": "Item collection, crafting, and trading mechanics.",
+                    "suggestedAnswers": [
+                        "Loadout Selection",
+                        "In-match Looting",
+                        "Backpack Management",
+                        "Ammo Types"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -237,7 +285,10 @@
             "level": 1,
             "order": 5,
             "description": "Explain the structure of the game world and the level design principles.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Vertical map design",
+                "Choke points and lanes"
+            ],
             "children": [
                 {
                     "id": "b885b765-6e7f-4044-9846-2932568ab223",
@@ -245,6 +296,11 @@
                     "level": 2,
                     "order": 1,
                     "description": "Overall world structure (open world, linear, hub-based).",
+                    "suggestedAnswers": [
+                        "Arena Maps (Symmetrical/Asymmetrical)",
+                        "Large Open World Map",
+                        "Linear Story Levels"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -255,6 +311,12 @@
                     "level": 2,
                     "order": 2,
                     "description": "A short description and key features of each area.",
+                    "suggestedAnswers": [
+                        "Urban City Center",
+                        "Abandoned Factory",
+                        "Desert Outpost",
+                        "Space Station"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -265,6 +327,11 @@
                     "level": 2,
                     "order": 3,
                     "description": "Puzzle types and difficulty levels.",
+                    "suggestedAnswers": [
+                        "Navigation Puzzles (Parkour)",
+                        "Hacking Mini-games",
+                        "Keycard Access Challenges"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -280,7 +347,10 @@
             "level": 1,
             "order": 6,
             "description": "Design of in-game menus, HUD, and UI flows.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Diegetic UI (Ammo on gun display)",
+                "Minimalist HUD"
+            ],
             "children": [
                 {
                     "id": "a9c44709-d2f1-4138-9e6c-b3815942d9da",
@@ -288,6 +358,12 @@
                     "level": 2,
                     "order": 1,
                     "description": "Information shown on-screen during gameplay.",
+                    "suggestedAnswers": [
+                        "Crosshair",
+                        "Health & Shield Bars",
+                        "Mini-map / Compass",
+                        "Ammo Counter"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -298,16 +374,26 @@
                     "level": 2,
                     "order": 2,
                     "description": "Structure of menus such as the main menu, settings, inventory, etc.",
+                    "suggestedAnswers": [
+                        "Splash Screen -> Main Menu -> Lobby",
+                        "Settings (Video, Audio, Controls)",
+                        "Scoreboard / Inventory Screen"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
                 },
                 {
                     "id": "ed15c8d3-a33b-4ceb-9aac-ee4b0dec1100",
-                    "title": "UX Prensipleri",
+                    "title": "UX Principles",
                     "level": 2,
                     "order": 3,
                     "description": "Accessibility and user experience guidelines.",
+                    "suggestedAnswers": [
+                        "Clear visual feedback for hits",
+                        "Readable fonts",
+                        "Intuitive navigation"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -324,7 +410,7 @@
             "order": 7,
             "description": "Define the game's visual identity and art direction.",
             "suggestedAnswers": [
-                "Stilize (Cel-shaded)",
+                "Stylized (Cel-shaded)",
                 "Realistic",
                 "Pixel Art",
                 "Low-Poly"
@@ -336,6 +422,12 @@
                     "level": 2,
                     "order": 1,
                     "description": "Overall visual mood and color palette.",
+                    "suggestedAnswers": [
+                        "Gritty Realism",
+                        "Cyberpunk Neon",
+                        "Vibrant Sci-Fi",
+                        "Dark Gothic"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -346,6 +438,11 @@
                     "level": 2,
                     "order": 2,
                     "description": "Character models and animation style.",
+                    "suggestedAnswers": [
+                        "Unique silhouettes for classes",
+                        "High-fidelity facial animations",
+                        "Tactical gear design"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -356,6 +453,11 @@
                     "level": 2,
                     "order": 3,
                     "description": "Visual approach for the world and environmental elements.",
+                    "suggestedAnswers": [
+                        "Weather effects (Rain, Snow)",
+                        "Dynamic lighting and shadows",
+                        "Varied biomes"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -371,7 +473,10 @@
             "level": 1,
             "order": 8,
             "description": "Describe the plan for sound effects, music, and voice-over.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Spatial Audio (HRTF)",
+                "Dynamic music system"
+            ],
             "children": [
                 {
                     "id": "85918523-d59a-4e40-8c70-7b7606210914",
@@ -379,6 +484,12 @@
                     "level": 2,
                     "order": 1,
                     "description": "The game's music genre and mood.",
+                    "suggestedAnswers": [
+                        "Orchestral / Epic",
+                        "Electronic / Synthwave",
+                        "Rock / Metal",
+                        "Ambient"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -389,16 +500,29 @@
                     "level": 2,
                     "order": 2,
                     "description": "Ambient audio, combat audio, UI sounds.",
+                    "suggestedAnswers": [
+                        "Gunshot impact & decay",
+                        "Footsteps on different materials",
+                        "Explosions",
+                        "UI feedback sounds"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
                 },
                 {
                     "id": "9ebda682-858a-44f7-aa10-c0469d7faa57",
-                    "title": "Seslendirme",
+                    "title": "Voice Acting",
                     "level": 2,
                     "order": 3,
-                    "description": "Diyaloglar seslendirilecek mi? Hangi dillerde?",
+                    "description": "Will there be voice acting? In which languages?",
+                    "suggestedAnswers": [
+                        "English",
+                        "Japanese",
+                        "German",
+                        "Full Voice Over",
+                        "Combat Barks only"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -410,7 +534,7 @@
         },
         {
             "id": "f1e9c560-a6f5-49ce-b4e6-bd7d014b221b",
-            "title": "Teknik Gereksinimler",
+            "title": "Technical Requirements",
             "level": 1,
             "order": 9,
             "description": "Describe the game engine and technical stack you will use.",
@@ -427,6 +551,10 @@
                     "level": 2,
                     "order": 1,
                     "description": "Which engine will be used, and why?",
+                    "suggestedAnswers": [
+                        "Unreal Engine (for graphical fidelity)",
+                        "Unity (for flexibility)"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -436,6 +564,12 @@
                     "title": "Minimum / Recommended System Requirements",
                     "level": 2,
                     "order": 2,
+                    "description": "Estimated hardware specs.",
+                    "suggestedAnswers": [
+                        "OS: Windows 10/11",
+                        "GPU: GTX 1060 / RTX 3060",
+                        "RAM: 8GB / 16GB"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -446,6 +580,11 @@
                     "level": 2,
                     "order": 3,
                     "description": "Network architecture if there are multiplayer features.",
+                    "suggestedAnswers": [
+                        "Dedicated Servers",
+                        "Listen Servers / P2P",
+                        "Tick Rate: 64Hz / 128Hz"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -464,7 +603,7 @@
             "suggestedAnswers": [
                 "Premium (one-time purchase)",
                 "Free-to-Play",
-                "Abonelik",
+                "Subscription",
                 "DLC / Season Pass"
             ],
             "children": [
@@ -474,6 +613,11 @@
                     "level": 2,
                     "order": 1,
                     "description": "What is the primary revenue source?",
+                    "suggestedAnswers": [
+                        "Game Sales",
+                        "In-Game Store",
+                        "Battle Pass"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -484,6 +628,11 @@
                     "level": 2,
                     "order": 2,
                     "description": "If there are microtransactions, what do they include?",
+                    "suggestedAnswers": [
+                        "Cosmetic Skins",
+                        "Weapon Charms",
+                        "XP Boosters"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -494,6 +643,11 @@
                     "level": 2,
                     "order": 3,
                     "description": "Plans for additional content.",
+                    "suggestedAnswers": [
+                        "Map Packs",
+                        "Story Expansions",
+                        "New Operators"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -509,14 +663,23 @@
             "level": 1,
             "order": 11,
             "description": "The game's marketing plan and community-building strategy.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Influencer Campaigns",
+                "Social Media Ads"
+            ],
             "children": [
                 {
                     "id": "9bd63c48-1404-437c-b19f-06b6bb277a7c",
                     "title": "Target Market",
                     "level": 2,
                     "order": 1,
-                    "description": "Hangi pazarda rekabet edeceksiniz?",
+                    "description": "In which market will you compete?",
+                    "suggestedAnswers": [
+                        "North America",
+                        "Europe",
+                        "Asia",
+                        "Global"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -527,6 +690,12 @@
                     "level": 2,
                     "order": 2,
                     "description": "Steam, social media, influencers, press.",
+                    "suggestedAnswers": [
+                        "YouTube / Twitch",
+                        "Twitter / Reddit / Discord",
+                        "Gaming Press / IGN",
+                        "Steam Next Fest"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -537,6 +706,11 @@
                     "level": 2,
                     "order": 3,
                     "description": "Community plans for Discord, Reddit, etc.",
+                    "suggestedAnswers": [
+                        "Discord Server",
+                        "Developer Blogs",
+                        "Community Feedback Polls"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -552,7 +726,11 @@
             "level": 1,
             "order": 12,
             "description": "Timeline and milestones for the development process.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "12 Months",
+                "24 Months",
+                "36+ Months"
+            ],
             "children": [
                 {
                     "id": "c0dcfd43-78c5-444d-81e4-9657933ada9b",
@@ -560,6 +738,11 @@
                     "level": 2,
                     "order": 1,
                     "description": "Pre-production, Production, Polish, Launch.",
+                    "suggestedAnswers": [
+                        "Pre-production (3 months)",
+                        "Production (12 months)",
+                        "Polishing (6 months)"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -569,6 +752,14 @@
                     "title": "Milestones",
                     "level": 2,
                     "order": 2,
+                    "description": "Key deliverables.",
+                    "suggestedAnswers": [
+                        "Prototype",
+                        "Vertical Slice",
+                        "Alpha",
+                        "Beta",
+                        "Gold"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -579,6 +770,10 @@
                     "level": 2,
                     "order": 3,
                     "description": "Target release date.",
+                    "suggestedAnswers": [
+                        "Q1 2025",
+                        "Q4 2026"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -594,7 +789,10 @@
             "level": 1,
             "order": 13,
             "description": "Team structure, roles, and budget planning.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Indie Team (Small)",
+                "AA Studio (Medium)"
+            ],
             "children": [
                 {
                     "id": "329d8066-def3-401b-a914-805f9391f9e1",
@@ -602,6 +800,12 @@
                     "level": 2,
                     "order": 1,
                     "description": "Team members and roles.",
+                    "suggestedAnswers": [
+                        "Game Designers",
+                        "Programmers",
+                        "Artists (3D/2D)",
+                        "Sound Designers"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -612,6 +816,11 @@
                     "level": 2,
                     "order": 2,
                     "description": "Freelancer and outsourcing plans.",
+                    "suggestedAnswers": [
+                        "Outsourced Audio",
+                        "Freelance Concept Artist",
+                        "Localization Firms"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -622,6 +831,11 @@
                     "level": 2,
                     "order": 3,
                     "description": "Estimated budget breakdown.",
+                    "suggestedAnswers": [
+                        "$100k - $500k",
+                        "$500k - $1M",
+                        "$1M+"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -637,13 +851,22 @@
             "level": 1,
             "order": 14,
             "description": "Risks the project may face and the mitigation plans.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Scope Creep",
+                "Running out of budget"
+            ],
             "children": [
                 {
                     "id": "495dcbd3-d855-43c4-a98f-b5f8d71c99ab",
-                    "title": "Teknik Riskler",
+                    "title": "Technical Risks",
                     "level": 2,
                     "order": 1,
+                    "description": "Potential technical hurdles.",
+                    "suggestedAnswers": [
+                        "Performance issues on low-end hardware",
+                        "Multiplayer latency / Netcode",
+                        "Complex physics bugs"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -653,6 +876,11 @@
                     "title": "Market Risks",
                     "level": 2,
                     "order": 2,
+                    "description": "Competition and market saturation.",
+                    "suggestedAnswers": [
+                        "High competition in FPS genre",
+                        "User acquisition costs"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -662,6 +890,12 @@
                     "title": "Risk Mitigation Plan",
                     "level": 2,
                     "order": 3,
+                    "description": "How to handle these risks.",
+                    "suggestedAnswers": [
+                        "Regular playtesting",
+                        "Community building early on",
+                        "Agile development process"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -681,7 +915,7 @@
                 "Colorblind support",
                 "Subtitle size setting",
                 "Control remapping",
-                "Zorluk seviyeleri"
+                "Difficulty levels"
             ],
             "children": [],
             "isExpanded": false,
@@ -697,8 +931,8 @@
             "suggestedAnswers": [
                 "English",
                 "Turkish",
-                "Almanca",
-                "Japonca",
+                "German",
+                "Japanese",
                 "Chinese (Simplified)"
             ],
             "children": [],
@@ -729,7 +963,11 @@
             "level": 1,
             "order": 18,
             "description": "Other games, films, and books that inspired your game.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Doom Eternal (Pacing)",
+                "Call of Duty (Gunplay)",
+                "Titanfall 2 (Movement)"
+            ],
             "children": [
                 {
                     "id": "62fe702e-56a4-4188-9de3-73d142579876",
@@ -737,6 +975,11 @@
                     "level": 2,
                     "order": 1,
                     "description": "Games you took inspiration from, and which aspects.",
+                    "suggestedAnswers": [
+                        "Counter-Strike (Economy)",
+                        "Apex Legends (Ping System)",
+                        "Valorant (Abilities)"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -747,6 +990,11 @@
                     "level": 2,
                     "order": 2,
                     "description": "Inspiration sources such as films, books, anime, etc.",
+                    "suggestedAnswers": [
+                        "John Wick (Action Choreography)",
+                        "Blade Runner (Visuals)",
+                        "Aliens (Atmosphere)"
+                    ],
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false

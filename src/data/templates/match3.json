@@ -1,0 +1,563 @@
+{
+    "id": "tpl-match3",
+    "genreName": "Match-3 Puzzle",
+    "description": "GDD template for Match-3 and Puzzle games",
+    "nodes": [
+        {
+            "id": "m3-exec-summary",
+            "title": "Executive Summary",
+            "level": 1,
+            "order": 1,
+            "description": "Summarize the puzzle experience and the hook.",
+            "suggestedAnswers": [
+                "A relaxing puzzle game where players match [elements] to renovate a [place].",
+                "A fast-paced competitive Match-3 game with RPG elements."
+            ],
+            "children": [
+                {
+                    "id": "m3-pitch",
+                    "title": "Elevator Pitch",
+                    "level": 2,
+                    "order": 1,
+                    "description": "The short hook of the game.",
+                    "suggestedAnswers": [
+                        "Candy Crush meets Home Design.",
+                        "Match gems to defeat monsters in an epic RPG adventure."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-usp",
+                    "title": "Unique Selling Point (USP)",
+                    "level": 2,
+                    "order": 2,
+                    "description": "What makes this Match-3 different?",
+                    "suggestedAnswers": [
+                        "Unique physics-based matching mechanics.",
+                        "Deep narrative integration with the puzzles.",
+                        "Real-time PvP multiplayer matching."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "m3-overview",
+            "title": "Game Overview",
+            "level": 1,
+            "order": 2,
+            "description": "Genre specifics, platform, and audience.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "m3-subgenre",
+                    "title": "Sub-Genre",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Specific category of Match-3.",
+                    "suggestedAnswers": [
+                        "Classic Swap Match-3",
+                        "Blast / Collapse (Tap to match)",
+                        "Line Drawing Match",
+                        "Puzzle RPG",
+                        "Meta-Layer Decoration (Decor-3)"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-platform",
+                    "title": "Target Platform",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Where will it be played?",
+                    "suggestedAnswers": [
+                        "Mobile (iOS/Android) - Portrait",
+                        "Mobile (iOS/Android) - Landscape",
+                        "Web / Facebook Instant Games",
+                        "PC / Steam"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-audience",
+                    "title": "Target Audience",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Demographics and player types.",
+                    "suggestedAnswers": [
+                        "Casual Female Audience (35+)",
+                        "Mid-core Puzzle Gamers",
+                        "Commuters playing in short bursts"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "m3-narrative",
+            "title": "Story and Meta Layer",
+            "level": 1,
+            "order": 3,
+            "description": "The story wrapping the puzzle gameplay (The Meta).",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "m3-setting",
+                    "title": "Setting & Theme",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Where does the game take place?",
+                    "suggestedAnswers": [
+                        "Renovating an old Mansion",
+                        "Magical Kingdom",
+                        "Culinary World / Restaurant",
+                        "Ancient Mystery / Detective"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-characters",
+                    "title": "Characters",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Main character and supporting cast.",
+                    "suggestedAnswers": [
+                        "The helpful guide (Protagonist)",
+                        "The Villain hindering progress",
+                        "Pets / Companions"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-meta-loop",
+                    "title": "Meta Gameplay Loop",
+                    "level": 2,
+                    "order": 3,
+                    "description": "How the puzzle fuels the story/decoration.",
+                    "suggestedAnswers": [
+                        "Complete Level -> Earn Stars -> Complete Task -> Advance Story",
+                        "Complete Level -> Earn Coins -> Buy Furniture"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "m3-mechanics",
+            "title": "Gameplay Mechanics",
+            "level": 1,
+            "order": 4,
+            "description": "The core puzzle rules and interactions.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "m3-core-rules",
+                    "title": "Core Rules",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Basic matching logic.",
+                    "suggestedAnswers": [
+                        "Swap adjacent tiles to match 3",
+                        "Match 4 creates a Line Blast",
+                        "Match 5 (T/L shape) creates a Bomb",
+                        "Match 5 (Line) creates a Color Bomb"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-elements",
+                    "title": "Game Elements (Pieces)",
+                    "level": 2,
+                    "order": 2,
+                    "description": "The standard items on the board.",
+                    "suggestedAnswers": [
+                        "Red Heart, Blue Drop, Green Leaf, Yellow Star",
+                        "Gems (Ruby, Sapphire, Emerald)",
+                        "Candies, Fruits, Cookies"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-blockers",
+                    "title": "Blockers and Obstacles",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Elements that increase difficulty.",
+                    "suggestedAnswers": [
+                        "Ice (Needs matching next to it)",
+                        "Chains (Needs matching inside it)",
+                        "Spreading Blocker (Chocolate/Moss)",
+                        "Multi-layered Boxes"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-powerups",
+                    "title": "Power-Ups (Boosters)",
+                    "level": 2,
+                    "order": 4,
+                    "description": "Items player can use to cheat/win.",
+                    "suggestedAnswers": [
+                        "Hammer (Destroy one tile)",
+                        "Shuffle (Rearrange board)",
+                        "Rainbow Ball (Start level with color bomb)",
+                        "Rocket (Clear row/column)"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "m3-level-design",
+            "title": "Level Design",
+            "level": 1,
+            "order": 5,
+            "description": "How levels are structured and balanced.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "m3-objectives",
+                    "title": "Level Objectives",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Winning conditions.",
+                    "suggestedAnswers": [
+                        "Collect X amount of [Color]",
+                        "Clear all Jelly/Ice",
+                        "Bring Ingredients to the bottom",
+                        "Timed Mode"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-board-layout",
+                    "title": "Board Layouts",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Shapes and physics of the grid.",
+                    "suggestedAnswers": [
+                        "Square Grid (9x9)",
+                        "Shaped Grids (Heart, Star)",
+                        "Portals (Teleport pieces)",
+                        "Moving Conveyor Belts"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-difficulty",
+                    "title": "Difficulty Curve",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Balancing plan.",
+                    "suggestedAnswers": [
+                        "Tutorial Levels (1-10)",
+                        "Introduction of new blockers every 20 levels",
+                        "Hard / Super Hard Level spikes"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "m3-ui",
+            "title": "User Interface (UI)",
+            "level": 1,
+            "order": 6,
+            "description": "Visual layout and user experience.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "m3-hud",
+                    "title": "In-Game HUD",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Screen elements during the puzzle.",
+                    "suggestedAnswers": [
+                        "Moves Counter (Prominent)",
+                        "Goal Tracker (Left/Right)",
+                        "Score Bar / Star Meter",
+                        "Booster Bar (Bottom)"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-map",
+                    "title": "Saga Map / Home Screen",
+                    "level": 2,
+                    "order": 2,
+                    "description": "How the player selects levels.",
+                    "suggestedAnswers": [
+                        "Winding Path (Saga Map)",
+                        "Renovation View (Isometric Mansion)",
+                        "List View"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "m3-art",
+            "title": "Art and Visual Style",
+            "level": 1,
+            "order": 7,
+            "description": "Visual identity of the game.",
+            "suggestedAnswers": [
+                "Cartoon / Casual",
+                "Flat Design",
+                "Realistic Gems",
+                "Fantasy Art"
+            ],
+            "children": [
+                {
+                    "id": "m3-vfx",
+                    "title": "VFX & Juice",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Feedback effects for matching.",
+                    "suggestedAnswers": [
+                        "Explosive Particle Effects",
+                        "Screen Shake on big combos",
+                        "Bright, saturated colors",
+                        "Satisfying 'Pop' animations"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "m3-audio",
+            "title": "Audio",
+            "level": 1,
+            "order": 8,
+            "description": "Sound design strategy.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "m3-sfx",
+                    "title": "Sound Effects (SFX)",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Key gameplay sounds.",
+                    "suggestedAnswers": [
+                        "Satisfying Crunch/Pop/Splash sounds",
+                        "Positive feedback chimes (Good, Great, Awesome)",
+                        "Level Win Fanfare"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-music",
+                    "title": "Music",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Background music mood.",
+                    "suggestedAnswers": [
+                        "Relaxing / Zen",
+                        "Upbeat / Cheerful",
+                        "Mysterious"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "m3-monetization",
+            "title": "Monetization",
+            "level": 1,
+            "order": 9,
+            "description": "How the game makes money (F2P Focus).",
+            "suggestedAnswers": [
+                "In-App Purchases (IAP)",
+                "Rewarded Ads",
+                "Hybrid Monetization"
+            ],
+            "children": [
+                {
+                    "id": "m3-economy",
+                    "title": "Economy & Currencies",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Soft and hard currencies.",
+                    "suggestedAnswers": [
+                        "Coins (Soft Currency - earned in game)",
+                        "Gems/Gold Bars (Hard Currency - bought)",
+                        "Lives (Energy System)"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-iap-items",
+                    "title": "IAP Offers",
+                    "level": 2,
+                    "order": 2,
+                    "description": "What do players buy?",
+                    "suggestedAnswers": [
+                        "+5 Moves (Continue)",
+                        "Booster Bundles",
+                        "Infinite Lives (1 hour)",
+                        "Piggy Bank unlock"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-ads",
+                    "title": "Ad Strategy",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Integration of ads.",
+                    "suggestedAnswers": [
+                        "Watch Ad for +3 Moves",
+                        "Watch Ad for Daily Spinner",
+                        "Watch Ad to double rewards"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "m3-social",
+            "title": "Social Features",
+            "level": 1,
+            "order": 10,
+            "description": "Social interactions and retention.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "m3-friends",
+                    "title": "Friends System",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Interaction between friends.",
+                    "suggestedAnswers": [
+                        "Send/Request Lives",
+                        "Leaderboard (Map progression)",
+                        "Friend Invites"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "m3-events",
+                    "title": "Live Ops / Events",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Time-limited events.",
+                    "suggestedAnswers": [
+                        "Star Tournament",
+                        "Team Battle / Clan Wars",
+                        "Season Pass / Battle Pass"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "m3-tech",
+            "title": "Technical",
+            "level": 1,
+            "order": 11,
+            "description": "Engine and tech stack.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "m3-engine",
+                    "title": "Game Engine",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Recommended engines for 2D Puzzle.",
+                    "suggestedAnswers": [
+                        "Unity (2D)",
+                        "Godot",
+                        "Defold",
+                        "PlayCanvas (Web)"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        }
+    ]
+}

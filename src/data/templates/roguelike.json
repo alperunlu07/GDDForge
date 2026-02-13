@@ -1,0 +1,1020 @@
+{
+  "id": "tpl-roguelike",
+  "genreName": "Roguelike",
+  "description": "GDD template for roguelike / roguelite games (run-based, procedural, permadeath, build-driven replayability)",
+  "nodes": [
+    {
+      "id": "8fb4c74e-9df5-44c4-ad34-617d314397f1",
+      "title": "Executive Summary",
+      "level": 1,
+      "order": 1,
+      "description": "Summarize your game in a single paragraph. It should be the summary of your pitch.",
+      "suggestedAnswers": [
+        "A run-based [sub-genre] where players chase high replayability through procedural levels, permadeath, and build synergies.",
+        "Players start each run with [starting kit], adapt to randomized loot/events, and aim to [primary objective] before the run ends."
+      ],
+      "children": [
+        {
+          "id": "813ae983-9835-406c-a7e4-9ab40c7096c5",
+          "title": "Elevator Pitch",
+          "level": 2,
+          "order": 1,
+          "description": "Explain your game in 1–2 sentences. Imagine you're pitching to an investor in an elevator.",
+          "suggestedAnswers": [
+            "A [camera/view] roguelike where you [core verb] through procedurally generated [dungeons/biomes] to craft broken builds before permadeath resets the run."
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "21cd6023-e9e4-4010-9705-72a515dce628",
+          "title": "Core Concept",
+          "level": 2,
+          "order": 2,
+          "description": "What is the game's core idea and unique selling point (USP)?",
+          "suggestedAnswers": [
+            "Our USP is [unique run modifier / build system] that makes every run feel meaningfully different while staying learnable.",
+            "We combine [combat style] + [meta progression philosophy] to deliver high-skill mastery and long-term retention."
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "292c27a3-0cb6-462d-ac35-5db46199e723",
+      "title": "Game Overview",
+      "level": 1,
+      "order": 2,
+      "description": "Define the game's overall genre, platform, and target audience.",
+      "suggestedAnswers": [
+        "A fast, build-driven action roguelite with short runs (20–40 min) and strong meta progression.",
+        "A turn-based traditional roguelike focused on tactical decision-making, procedural dungeons, and permadeath."
+      ],
+      "children": [
+        {
+          "id": "c055d2eb-c02a-4f89-af80-2aa6e7aff4b3",
+          "title": "Genre",
+          "level": 2,
+          "order": 1,
+          "description": "What are your game's main and sub-genres?",
+          "suggestedAnswers": [
+            "Action Roguelite (real-time combat)",
+            "Traditional Roguelike (turn-based, grid-based)",
+            "Deckbuilder Roguelike",
+            "Tactical Roguelite (squad/strategy)",
+            "Bullet Hell Roguelite",
+            "Survival Roguelike",
+            "Metroidvania Roguelite"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "a0f959ba-5047-4da5-8a33-e5f6f8c1d32e",
+          "title": "Target Platform",
+          "level": 2,
+          "order": 2,
+          "description": "Which platforms will the game release on?",
+          "suggestedAnswers": [
+            "PC (Steam / Epic Games)",
+            "PlayStation 5",
+            "Xbox Series X/S",
+            "Nintendo Switch",
+            "Mobile (iOS/Android)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "1368743e-1bea-4ea0-a400-ad75c2558c12",
+          "title": "Target Audience",
+          "level": 2,
+          "order": 3,
+          "description": "Who will play your game? Age range and player profile.",
+          "suggestedAnswers": [
+            "Roguelike fans who enjoy mastery and experimentation (ages 16–35)",
+            "Indie action players looking for short, repeatable sessions",
+            "Strategy/tactics players who prefer high decision density and permadeath stakes"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "ea4ca22a-ed1d-4c9d-81cb-9eef9d93f258",
+          "title": "Gameplay Flow Summary",
+          "level": 2,
+          "order": 4,
+          "description": "Describe the player's experience in a typical session (one run).",
+          "suggestedAnswers": [
+            "Hub/Base -> Choose loadout/character -> Start Run -> Room-to-room progression -> Boss -> Rewards/Unlocks -> Next Run",
+            "Start Run -> Explore + fight -> Loot + choose upgrades -> Branching path decision -> Boss -> Death or Clear -> Meta progression"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "fbdf3668-4a4e-4efa-94f2-ec258ed35750",
+      "title": "Story and Narrative",
+      "level": 1,
+      "order": 3,
+      "description": "Detail the game's story world, characters, and narrative delivery (often run-based or modular in roguelikes).",
+      "suggestedAnswers": [
+        "Light narrative with strong atmosphere; story delivered via NPC dialogues and item descriptions across runs.",
+        "Run-to-run progression reveals lore gradually (unlockable cutscenes, codex entries, boss memories)."
+      ],
+      "children": [
+        {
+          "id": "bfb3b968-6527-42e0-bed6-c02a5ccbf711",
+          "title": "World (Lore)",
+          "level": 2,
+          "order": 1,
+          "description": "The game universe's history, rules, and atmosphere.",
+          "suggestedAnswers": [
+            "A [theme] world where [central mystery] drives repeated expeditions into [the dungeon/zone].",
+            "Lore is fragmented and discovered through rooms, relics, and NPC encounters."
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "08406cf5-9f3c-43ab-b9c5-46961cb0604c",
+          "title": "Run Narrative Structure",
+          "level": 2,
+          "order": 2,
+          "description": "How narrative is structured across runs (meta story, milestones, endings).",
+          "suggestedAnswers": [
+            "Narrative beats unlock after [N] clears / boss kills / specific route conditions.",
+            "Each run can produce emergent stories through randomized events and consequences."
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "7c4a58f7-af03-447c-8b09-45ff098af058",
+          "title": "Characters & NPCs",
+          "level": 2,
+          "order": 3,
+          "description": "Protagonists, playable classes, hub NPCs, merchants, and bosses.",
+          "suggestedAnswers": [
+            "Playable characters/classes with distinct starting kits and playstyles (e.g., glass-cannon, tank, summoner).",
+            "Hub NPCs (blacksmith, healer, lorekeeper) with relationship/progression arcs across runs.",
+            "Bosses as 'skill checks' with readable patterns and phase changes."
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "71b6fca0-f161-40fe-a900-57976dcce918",
+          "title": "Events & Encounters",
+          "level": 2,
+          "order": 4,
+          "description": "Optional story events, choices, and consequences inside a run.",
+          "suggestedAnswers": [
+            "Branching events with risk/reward choices (curse for power, sacrifice for relic).",
+            "Rare encounters that change future room pools (unlock biome, spawn new enemy faction)."
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "e20e231a-4105-4a75-9548-9c61a8a62629",
+      "title": "Gameplay Mechanics",
+      "level": 1,
+      "order": 4,
+      "description": "Detail the game's core mechanics and player interactions (run loop, build crafting, risk/reward).",
+      "suggestedAnswers": [
+        "Procedural generation + permadeath create high stakes; builds emerge from item synergies and upgrade choices.",
+        "Core loop: fight/explore -> loot -> choose upgrades -> manage resources -> boss -> repeat."
+      ],
+      "children": [
+        {
+          "id": "5b7fc8dd-6d35-46af-b2b7-621f417b6d82",
+          "title": "Core Mechanics",
+          "level": 2,
+          "order": 1,
+          "description": "The core mechanics the player will use constantly.",
+          "suggestedAnswers": [
+            "Run-based progression with permadeath (death resets run, not meta unlocks)",
+            "Procedural rooms/levels (seeded generation)",
+            "Resource economy (health, currency, keys, stamina, mana)",
+            "Risk/Reward choices (curses, bargains, time pressure)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "69bdecee-1fa3-4bb5-a273-5c76e0c695c1",
+          "title": "Combat System",
+          "level": 2,
+          "order": 2,
+          "description": "Detailed explanation of how combat works (varies by subgenre).",
+          "suggestedAnswers": [
+            "Pattern-based enemies and bosses (telegraphed attacks, phases)",
+            "Build-defining weapon/skill system (cooldowns, combos, status effects)",
+            "Elemental/status synergies (burn/freeze/poison/bleed) with stack rules",
+            "Dodging/blocking/parry windows (if action-focused)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "ebf1940e-47de-46fd-9c56-2728bef5f3f7",
+          "title": "Progression System",
+          "level": 2,
+          "order": 3,
+          "description": "In-run upgrades vs meta progression across runs.",
+          "suggestedAnswers": [
+            "In-run: choices after rooms (talents, relics, cards, mutations) that define the build",
+            "Meta: unlock new characters/weapons/starting boons, not raw power (or limited power)",
+            "Difficulty tiers/modifiers (heat levels, ascension, pact system)",
+            "Achievements that unlock content (new biomes, bosses, relic pools)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "3bd95e4a-032c-4af2-a0b0-3fe8c9511368",
+          "title": "Inventory & Item System",
+          "level": 2,
+          "order": 4,
+          "description": "Loot, relics, cards, crafting, vendors, and how randomness is controlled.",
+          "suggestedAnswers": [
+            "Rarity tiers + item tags to enable predictable synergies (e.g., 'fire', 'crit', 'summon')",
+            "Limited slots to force meaningful choices (keep/sell/sacrifice)",
+            "Shops/merchants with curated offers + reroll costs",
+            "Upgrade/crafting system that transforms items mid-run (merge, enchant, augment)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "8f113fd9-462a-40ea-b97b-c36c7a016c15",
+      "title": "Level Design",
+      "level": 1,
+      "order": 5,
+      "description": "Explain the structure of the run, procedural generation rules, and pacing.",
+      "suggestedAnswers": [
+        "Room-based procedural dungeon with branching paths and distinct biomes.",
+        "Node-map progression (choose next encounter type like combat/shop/event/elite)."
+      ],
+      "children": [
+        {
+          "id": "f9cfea2a-f139-4a0f-9976-6cac5bc8ae7b",
+          "title": "Run Structure / Map",
+          "level": 2,
+          "order": 1,
+          "description": "Overall structure (rooms, floors, node maps, hubs).",
+          "suggestedAnswers": [
+            "Room-based floors: Start -> Combat rooms -> Elite -> Shop -> Boss",
+            "Branching node map with visible upcoming choices (combat/event/treasure/rest)",
+            "Biome sequence with escalating difficulty and unique rules per biome"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "99fdf529-e7bf-4421-bd7d-d7be7f68bafe",
+          "title": "Area / Biome List",
+          "level": 2,
+          "order": 2,
+          "description": "A short description and key features of each biome/area.",
+          "suggestedAnswers": [
+            "Biome 1: [Theme] — starter enemies, basic hazards, tutorialization",
+            "Biome 2: [Theme] — introduces new mechanics (traps, status effects, elites)",
+            "Biome 3: [Theme] — high pressure, mixed enemy compositions, tougher elites",
+            "Final: Boss Lair — multi-phase boss + unique arena rules"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "937be6a8-8765-4d5b-a403-f6ee4ea61b32",
+          "title": "Procedural Generation Rules",
+          "level": 2,
+          "order": 3,
+          "description": "How you generate rooms/paths and keep fairness (anti-frustration rules).",
+          "suggestedAnswers": [
+            "Room pools with constraints (no impossible layouts; telegraphed hazards)",
+            "Seeded RNG with 'pity timers' for key drops and build enablers",
+            "Encounter budgets per room (enemy point system) to control difficulty spikes",
+            "Guaranteed services cadence (shop/rest every [X] rooms) to stabilize runs"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "fb2c042a-566c-41df-888e-86fc0abb07a1",
+          "title": "Difficulty & Pacing",
+          "level": 2,
+          "order": 4,
+          "description": "How difficulty ramps during a run and across meta difficulty tiers.",
+          "suggestedAnswers": [
+            "Within-run ramp via enemy scaling + elite density + boss phase complexity",
+            "Difficulty modifiers (Heat/Ascension) add rules instead of pure stat inflation",
+            "Time pressure option (optional timer/reward) without forcing speedruns"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "8a99d44e-5b94-4cfd-84e7-39c5a87978c7",
+      "title": "User Interface (UI)",
+      "level": 1,
+      "order": 6,
+      "description": "Design of in-game menus, HUD, and run-navigation UI.",
+      "suggestedAnswers": [
+        "Readable combat HUD with buff/debuff clarity and fast build inspection.",
+        "Map-first UX for roguelites: path choice, room type icons, and risk indicators."
+      ],
+      "children": [
+        {
+          "id": "7191b656-0171-4fac-a10e-a81fb41d575d",
+          "title": "HUD Design",
+          "level": 2,
+          "order": 1,
+          "description": "Information shown on-screen during gameplay.",
+          "suggestedAnswers": [
+            "Health/Shield + resource meters (stamina/mana)",
+            "Buff/Debuff bar with stack counts + tooltips",
+            "Mini-map or room objectives (optional in traditional roguelikes)",
+            "Quick build panel (active relics/cards, current synergies)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "91a6e1af-39ff-40fe-aaeb-a4947aaac87d",
+          "title": "Menu Flow",
+          "level": 2,
+          "order": 2,
+          "description": "Structure of menus such as the main menu, hub, run prep, meta upgrades.",
+          "suggestedAnswers": [
+            "Splash -> Main Menu -> Hub/Base -> Loadout/Character -> Start Run",
+            "Run Pause -> Inventory/Deck -> Map -> Settings",
+            "Post-Run Summary -> Rewards/Unlocks -> Hub"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "fdb46f84-9192-4ffd-ac72-bf12d40148ee",
+          "title": "UX Principles",
+          "level": 2,
+          "order": 3,
+          "description": "Accessibility and user experience guidelines.",
+          "suggestedAnswers": [
+            "Fast build readability (icons + consistent keywords)",
+            "Clear telegraphs and hit feedback",
+            "Minimal friction between runs (one-click restart, fast recap)",
+            "Controller-first navigation (if on console)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "3e13da8e-8bbd-43d8-8c36-470cb384e56b",
+      "title": "Art and Visual Style",
+      "level": 1,
+      "order": 7,
+      "description": "Define the game's visual identity and art direction (clarity is key for roguelikes).",
+      "suggestedAnswers": [
+        "Stylized 2D with strong readability (silhouettes, VFX clarity, color-coded danger).",
+        "Pixel art with high-contrast effects and distinct biome palettes."
+      ],
+      "children": [
+        {
+          "id": "f1d738a8-fb82-45ed-80d4-64bdd214d9f7",
+          "title": "Art Direction",
+          "level": 2,
+          "order": 1,
+          "description": "Overall visual mood and color palette.",
+          "suggestedAnswers": [
+            "High-contrast readability with biome-based palette shifts",
+            "Dark fantasy / gothic atmosphere with bright telegraphs",
+            "Neon sci-fi with clean UI and bold VFX"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "c68dcb25-c2e0-4ebe-a4ec-de50ff388d4d",
+          "title": "Character Design",
+          "level": 2,
+          "order": 2,
+          "description": "Playable characters, enemies, bosses, and animation approach.",
+          "suggestedAnswers": [
+            "Distinct silhouettes per enemy archetype (charger, ranged, summoner, elite)",
+            "Bosses with exaggerated windups and phase-transition tells",
+            "Readable VFX language for elements/status effects"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "99ae61ec-ede3-4e50-8446-bbe0b6563229",
+          "title": "Environment Design",
+          "level": 2,
+          "order": 3,
+          "description": "Rooms/tilesets/biomes and how hazards are communicated visually.",
+          "suggestedAnswers": [
+            "Modular room tiles with clear navigation and hazard zones",
+            "Interactive props (traps, breakables, shrines, doors)",
+            "Biome-specific hazards (ice slip, lava ticks, poison gas) with obvious visuals"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "3e803110-216f-4c61-b848-7a8d5dd0ed6b",
+      "title": "Audio and Music",
+      "level": 1,
+      "order": 8,
+      "description": "Describe the plan for sound effects, music, and voice-over (often modular per room/biome).",
+      "suggestedAnswers": [
+        "Adaptive music that layers intensity based on combat state and elite/boss presence.",
+        "Strong SFX feedback for hits, crits, dodges, and rare drops."
+      ],
+      "children": [
+        {
+          "id": "bf3ce762-c882-43ed-9be0-ca9b28f8e73c",
+          "title": "Music Style",
+          "level": 2,
+          "order": 1,
+          "description": "The game's music genre and mood.",
+          "suggestedAnswers": [
+            "Dark ambient + percussion for tension ramps",
+            "Upbeat electronic for fast action roguelites",
+            "Orchestral for epic boss fights and reveals"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "bc41d4f8-3bc1-4381-929a-fce90c72eb82",
+          "title": "Sound Effects",
+          "level": 2,
+          "order": 2,
+          "description": "Ambient audio, combat audio, UI sounds.",
+          "suggestedAnswers": [
+            "Clear enemy attack telegraph sounds (pre-hit cues)",
+            "Distinct pickup sounds by rarity tier",
+            "UI confirm/cancel and upgrade selection feedback",
+            "Biome ambiences (wind, drip, machinery) with subtle loops"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "bfd8174d-aa55-4a82-909d-c35d586a11f1",
+          "title": "Voice Acting",
+          "level": 2,
+          "order": 3,
+          "description": "Will there be voice acting? In which languages?",
+          "suggestedAnswers": [
+            "Minimal VO (barks for bosses/NPCs) to keep scope controlled",
+            "Full VO for hub NPC arcs (optional stretch goal)",
+            "Text-first with partial VO (key scenes only)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "69aa2221-7e91-4352-a52b-c3e630a3f099",
+      "title": "Technical Requirements",
+      "level": 1,
+      "order": 9,
+      "description": "Describe the game engine and technical stack you will use (proc-gen, save, balance tooling).",
+      "suggestedAnswers": [
+        "Unity or Unreal with a seeded procedural generation system and robust save/telemetry.",
+        "Tooling-first approach: content pipelines for rooms/items/enemies and balance simulation."
+      ],
+      "children": [
+        {
+          "id": "6d09cb23-2aed-47b2-8f91-75d76e71e432",
+          "title": "Game Engine",
+          "level": 2,
+          "order": 1,
+          "description": "Which engine will be used, and why?",
+          "suggestedAnswers": [
+            "Unity (fast iteration, 2D tooling, broad platform support)",
+            "Unreal Engine (high-end visuals, strong tooling for 3D action)",
+            "Godot (open-source, lightweight, good for 2D)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "02630bc6-b698-43b6-adf4-1fefc4f7023d",
+          "title": "Procedural Generation & Save System",
+          "level": 2,
+          "order": 2,
+          "description": "How proc-gen works technically, and how you handle persistence.",
+          "suggestedAnswers": [
+            "Seeded generation with deterministic room assembly + RNG streams",
+            "Run save (mid-run suspend/resume) + meta save (unlocks, settings)",
+            "Content definition via data (JSON/ScriptableObjects) for easy tuning",
+            "Balance tools: encounter simulator, item pool analytics"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "6df268b5-f73a-4ecd-b169-b9f75aa05757",
+          "title": "Minimum / Recommended System Requirements",
+          "level": 2,
+          "order": 3,
+          "description": "Estimated hardware specs.",
+          "suggestedAnswers": [
+            "OS: Windows 10/11 / macOS (optional) / Linux (optional)",
+            "GPU: Integrated OK (2D) / GTX 960+ (3D action) depending on scope",
+            "RAM: 8GB / 16GB"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "ca56c007-eb50-4453-a10c-e290212c66d1",
+      "title": "Monetization",
+      "level": 1,
+      "order": 10,
+      "description": "The game's revenue model and pricing strategy (common: premium with expansions).",
+      "suggestedAnswers": [
+        "Premium (one-time purchase) with optional DLC expansions.",
+        "Premium + cosmetic-only DLC (skins, soundtrack, artbook) without pay-to-win."
+      ],
+      "children": [
+        {
+          "id": "c8c4af82-ec53-4dc8-96e7-13c8050c7b48",
+          "title": "Revenue Model",
+          "level": 2,
+          "order": 1,
+          "description": "What is the primary revenue source?",
+          "suggestedAnswers": [
+            "Premium game sale",
+            "Premium + DLC expansions (new biomes/bosses/characters)",
+            "Premium + cosmetic/supporter pack"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "dc73a50c-c85e-46df-aa78-a2c800e61ca4",
+          "title": "In-Game Purchases",
+          "level": 2,
+          "order": 2,
+          "description": "If there are microtransactions, what do they include? (avoid pay-to-win for trust).",
+          "suggestedAnswers": [
+            "Cosmetics only (skins, VFX variants, UI themes)",
+            "Soundtrack / Artbook as optional purchase",
+            "Expansion unlocks (content packs) instead of consumables"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "9a0011fb-cfbf-4342-b8ce-5665eddb467f",
+          "title": "DLC Plan",
+          "level": 2,
+          "order": 3,
+          "description": "Plans for additional content.",
+          "suggestedAnswers": [
+            "New biome + enemies + boss + relic pool",
+            "New character/class with unique mechanics",
+            "Challenge modes (endless, gauntlet, daily seeds) as free updates"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "a3113d52-3f42-4ad0-a447-4aae7a6ac9e2",
+      "title": "Marketing Strategy",
+      "level": 1,
+      "order": 11,
+      "description": "The game's marketing plan and community-building strategy (streamer-friendly genre).",
+      "suggestedAnswers": [
+        "Steam-first marketing with festivals, demos, and streamer/YouTuber outreach.",
+        "Community-driven balance feedback and roadmap transparency."
+      ],
+      "children": [
+        {
+          "id": "29395545-0f0b-4a15-a863-1f7a0385d86d",
+          "title": "Target Market",
+          "level": 2,
+          "order": 1,
+          "description": "In which market will you compete?",
+          "suggestedAnswers": [
+            "PC Indie (Steam) as primary",
+            "Console players who enjoy roguelites (Switch/PS/Xbox)",
+            "Global (localized store page + community hubs)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "fff763a0-0ef4-4445-9960-e9f6e5c08eae",
+          "title": "Marketing Channels",
+          "level": 2,
+          "order": 2,
+          "description": "Storefronts, social media, influencers, press.",
+          "suggestedAnswers": [
+            "Steam Next Fest / themed festivals (roguelike, indie)",
+            "YouTube / Twitch (build showcases, challenge runs)",
+            "Twitter / Reddit / Discord for updates and patch notes",
+            "Press kits + demo keys for indie outlets"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "251ee780-1433-45aa-9eb1-2a2fe9de371d",
+          "title": "Community Management",
+          "level": 2,
+          "order": 3,
+          "description": "Community plans for Discord, Reddit, etc.",
+          "suggestedAnswers": [
+            "Discord Server (build sharing, feedback, patch previews)",
+            "Weekly balance notes + community polls",
+            "Daily/Weekly seeded challenges with leaderboards"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "4fcbce36-322a-4753-9c3d-a6e871c31477",
+      "title": "Project Timeline",
+      "level": 1,
+      "order": 12,
+      "description": "Timeline and milestones for the development process.",
+      "suggestedAnswers": [
+        "12–18 months depending on content scope and art style.",
+        "Early playable prototype -> vertical slice -> content production -> polish -> launch."
+      ],
+      "children": [
+        {
+          "id": "61bccb4b-1262-4e17-8a9f-242333e47ea4",
+          "title": "Development Phases",
+          "level": 2,
+          "order": 1,
+          "description": "Pre-production, Production, Polish, Launch.",
+          "suggestedAnswers": [
+            "Prototype (1–2 months): core loop + 1 biome + 1 boss",
+            "Vertical Slice (2–3 months): full run structure + meta progression + basic content tools",
+            "Production (6–10 months): content scaling (biomes/enemies/items) + balance",
+            "Polish (2–4 months): UX, performance, tuning, QA, localization"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "07049522-9eac-4ea1-bdfb-a37d233ebdd3",
+          "title": "Milestones",
+          "level": 2,
+          "order": 2,
+          "description": "Key deliverables.",
+          "suggestedAnswers": [
+            "Playable Prototype",
+            "Vertical Slice",
+            "Alpha (content complete-ish)",
+            "Beta (balance + bugfix focus)",
+            "Gold (release candidate)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "a98d6aa6-a375-4539-8140-608d8dafc30c",
+          "title": "Launch Date",
+          "level": 2,
+          "order": 3,
+          "description": "Target release date.",
+          "suggestedAnswers": [
+            "Q4 2026",
+            "Q1 2027",
+            "EA (Early Access) first, then 1.0"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "2b9d7af6-2f22-48e5-8137-e5a5eb509994",
+      "title": "Team and Resources",
+      "level": 1,
+      "order": 13,
+      "description": "Team structure, roles, and budget planning.",
+      "suggestedAnswers": [
+        "Small indie team with strong design/balance focus and content pipeline tooling.",
+        "Outsource art/audio selectively to accelerate content production."
+      ],
+      "children": [
+        {
+          "id": "583135cd-9720-4845-8bf3-a8281dabb2b2",
+          "title": "Team Structure",
+          "level": 2,
+          "order": 1,
+          "description": "Team members and roles.",
+          "suggestedAnswers": [
+            "Game Designer (systems + balance)",
+            "Programmer(s) (proc-gen, combat, tools, UI)",
+            "Artist(s) (characters, VFX, environments)",
+            "Audio / Composer",
+            "QA / Playtest coordinator (part-time)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "7c01afdb-4eb6-4d9c-984d-58396a0ce18d",
+          "title": "External Resources",
+          "level": 2,
+          "order": 2,
+          "description": "Freelancer and outsourcing plans.",
+          "suggestedAnswers": [
+            "Outsourced music/sound pack + custom boss themes",
+            "Freelance concept art for bosses/biomes",
+            "Localization vendors for store page + in-game text"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "bb0eb594-eaf7-4335-ad7a-d7f103266484",
+          "title": "Budget Plan",
+          "level": 2,
+          "order": 3,
+          "description": "Estimated budget breakdown.",
+          "suggestedAnswers": [
+            "$20k - $100k (lean indie)",
+            "$100k - $500k (content-heavy indie)",
+            "$500k+ (premium art/animation + larger scope)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "368a31af-8dfe-42f9-a87d-70c37ed4221b",
+      "title": "Risk Analysis",
+      "level": 1,
+      "order": 14,
+      "description": "Risks the project may face and the mitigation plans (balance + replayability are key for roguelikes).",
+      "suggestedAnswers": [
+        "Balance risk: RNG can feel unfair; must design controlled randomness and clarity.",
+        "Content risk: replayability requires variety without bloating scope."
+      ],
+      "children": [
+        {
+          "id": "8402f219-89c0-4404-93b4-8a9a2009bea4",
+          "title": "Design & Balance Risks",
+          "level": 2,
+          "order": 1,
+          "description": "Risks related to progression, difficulty, RNG fairness, and build diversity.",
+          "suggestedAnswers": [
+            "RNG frustration (no build enablers) -> add pity timers and curated shop offers",
+            "Dominant meta builds -> regular balance patches + nerf/buff cadence",
+            "Runs too long/short -> tune room count and pacing gates"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "59822c83-efb0-49c6-94d8-cbfcb7c76f27",
+          "title": "Technical Risks",
+          "level": 2,
+          "order": 2,
+          "description": "Potential technical hurdles.",
+          "suggestedAnswers": [
+            "Procedural generation producing broken/soft-lock layouts -> validation + test seeds",
+            "Save system corruption / desync between run/meta -> robust versioning + backups",
+            "Performance spikes with many VFX/enemies -> pooling + profiling budgets"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "37af846c-3a1e-4931-a1f5-6a741bec055d",
+          "title": "Risk Mitigation Plan",
+          "level": 2,
+          "order": 3,
+          "description": "How to handle these risks.",
+          "suggestedAnswers": [
+            "Telemetry: track run outcomes, item pick rates, death causes",
+            "Automated playtests / simulation to detect outliers",
+            "Community test branch + staged rollouts for balance updates"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "5ab227a1-83c0-4669-9372-db8c17f78377",
+      "title": "Accessibility",
+      "level": 1,
+      "order": 15,
+      "description": "Accessibility features for players with different needs.",
+      "suggestedAnswers": [
+        "Colorblind modes with danger/rarity not relying only on color",
+        "Text scaling and UI contrast options",
+        "Toggleable screen shake / flashing effects",
+        "Difficulty modifiers and assist options (optional)"
+      ],
+      "children": [],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "9e05c3a0-c5ca-4003-ba99-85d0bbdcce89",
+      "title": "Localization",
+      "level": 1,
+      "order": 16,
+      "description": "Languages the game will support and the localization plan.",
+      "suggestedAnswers": [
+        "English (launch)",
+        "Turkish (strong indie audience, optional)",
+        "German / French / Spanish (EU reach)",
+        "Japanese / Korean / Chinese (Simplified) (if targeting Asia/Steam)"
+      ],
+      "children": [],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "17726523-7e0e-4cc8-8d32-09d67b77e95a",
+      "title": "Legal and Age Ratings",
+      "level": 1,
+      "order": 17,
+      "description": "Ratings such as PEGI and ESRB, and other legal requirements.",
+      "suggestedAnswers": [
+        "PEGI 12 / PEGI 16 (depending on violence)",
+        "ESRB T (Teen) / ESRB M (Mature)",
+        "Photosensitivity warning (important with VFX-heavy roguelites)"
+      ],
+      "children": [],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    },
+    {
+      "id": "ebb01396-b05e-47d8-8f97-1ae1e939796a",
+      "title": "References and Inspirations",
+      "level": 1,
+      "order": 18,
+      "description": "Other games, films, and books that inspired your game.",
+      "suggestedAnswers": [
+        "Hades (pacing + narrative across runs)",
+        "Dead Cells (combat feel + meta progression)",
+        "Slay the Spire (choice-driven build crafting)"
+      ],
+      "children": [
+        {
+          "id": "01a2b64b-d324-4e49-918e-bda2ccb214b4",
+          "title": "Game References",
+          "level": 2,
+          "order": 1,
+          "description": "Games you took inspiration from, and which aspects.",
+          "suggestedAnswers": [
+            "The Binding of Isaac (item synergies + run variety)",
+            "Spelunky (risk/reward + emergent moments)",
+            "Enter the Gungeon (bullet patterns + weapon variety)",
+            "FTL (event choices + systemic tension)",
+            "Darkest Dungeon (stress + long-term consequences)"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        },
+        {
+          "id": "2cdd1908-0f97-4bb8-9284-c027d27c10b7",
+          "title": "Other Media",
+          "level": 2,
+          "order": 2,
+          "description": "Inspiration sources such as films, books, anime, etc.",
+          "suggestedAnswers": [
+            "Mythology / folklore for archetypes and bosses",
+            "Sci-fi short stories for event writing and worldbuilding",
+            "Dungeon synth / dark ambient playlists for mood references"
+          ],
+          "isExpanded": false,
+          "content": "",
+          "isCustom": false
+        }
+      ],
+      "isExpanded": false,
+      "content": "",
+      "isCustom": false
+    }
+  ]
+}

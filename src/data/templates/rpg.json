@@ -1,6 +1,6 @@
 {
-    "id": "tpl-rpg",
-    "genreName": "RPG",
+    "id": "tpl-rpg2",
+    "genreName": "RPG2",
     "description": "Comprehensive GDD template for role-playing games",
     "nodes": [
         {
@@ -51,7 +51,11 @@
             "level": 1,
             "order": 2,
             "description": "Define the game's overall genre, platform, and target audience.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "A story-driven action RPG with tactical combat and meaningful player choices, releasing on PC and consoles for mature audiences.",
+                "An open-world RPG blending exploration, crafting, and deep narrative, targeted at fans of classic and modern RPGs.",
+                "A turn-based tactical RPG with strategic depth and character progression, aimed at hardcore strategy gamers."
+            ],
             "children": [
                 {
                     "id": "b9d73f93-00e9-4cef-a1e0-84f2a42c3513",
@@ -94,7 +98,7 @@
                     "description": "Who will play your game? Age range and player profile.",
                     "suggestedAnswers": [
                         "Hardcore RPG fans (ages 18–35)",
-                        "Casual oyuncular (12+)",
+                        "Casual players (12+)",
                         "JRPG enthusiasts"
                     ],
                     "isExpanded": false,
@@ -122,7 +126,11 @@
             "level": 1,
             "order": 3,
             "description": "Detail the game's story world, characters, and narrative flow.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "An epic fantasy tale where the player uncovers an ancient prophecy in a war-torn world.",
+                "A dark, mature narrative exploring themes of betrayal, redemption, and moral choices.",
+                "A character-driven story with branching paths and multiple endings based on player decisions."
+            ],
             "children": [
                 {
                     "id": "80ddf422-76ea-4177-9a3c-02bc59187fb4",
@@ -149,7 +157,7 @@
                 },
                 {
                     "id": "8092c796-9d4c-481b-8c31-0a9bc3478b0f",
-                    "title": "Karakterler",
+                    "title": "Characters",
                     "level": 2,
                     "order": 3,
                     "description": "Detailed profiles of main and supporting characters.",
@@ -178,7 +186,11 @@
             "level": 1,
             "order": 4,
             "description": "Detail the game's core mechanics and player interactions.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Core loop: exploration, tactical combat, dialogue choices, and character progression.",
+                "Real-time action combat combined with deep skill trees and crafting systems.",
+                "Turn-based strategy battles with positioning, elemental weaknesses, and combo attacks."
+            ],
             "children": [
                 {
                     "id": "4005eb5d-0150-4b49-a0aa-6d70305ea48e",
@@ -237,7 +249,11 @@
             "level": 1,
             "order": 5,
             "description": "Explain the structure of the game world and the level design principles.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Semi-open world with interconnected regions, each with unique biomes and secrets.",
+                "Linear story progression with optional open areas for side content and exploration.",
+                "Hub-based design where players return to central locations between missions."
+            ],
             "children": [
                 {
                     "id": "0b8581a7-65f2-4a04-8ee0-134a8982a70e",
@@ -280,7 +296,11 @@
             "level": 1,
             "order": 6,
             "description": "Design of in-game menus, HUD, and UI flows.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Minimalist HUD with customizable elements for immersion and accessibility.",
+                "Intuitive radial menus for quick access during combat and exploration.",
+                "Clean, modern interface with tooltips and color-coded information."
+            ],
             "children": [
                 {
                     "id": "e10f075b-ef11-4e5f-af22-8cfab51f8da5",
@@ -304,7 +324,7 @@
                 },
                 {
                     "id": "1f90cb64-78a8-450f-b799-edd7e1eaae14",
-                    "title": "UX Prensipleri",
+                    "title": "UX Principles",
                     "level": 2,
                     "order": 3,
                     "description": "Accessibility and user experience guidelines.",
@@ -324,7 +344,7 @@
             "order": 7,
             "description": "Define the game's visual identity and art direction.",
             "suggestedAnswers": [
-                "Stilize (Cel-shaded)",
+                "Stylized (Cel-shaded)",
                 "Realistic",
                 "Pixel Art",
                 "Low-Poly"
@@ -371,7 +391,11 @@
             "level": 1,
             "order": 8,
             "description": "Describe the plan for sound effects, music, and voice-over.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Epic orchestral soundtrack with dynamic layers that change based on combat intensity.",
+                "Ambient atmospheric music combined with realistic sound effects for immersion.",
+                "Rock/metal inspired tracks for boss battles and exploration themes."
+            ],
             "children": [
                 {
                     "id": "ee0cfa2a-2f7d-443d-b3f9-8b4a1d8513cc",
@@ -395,10 +419,10 @@
                 },
                 {
                     "id": "bc352cf2-cb23-4611-ab31-fa46469880ba",
-                    "title": "Seslendirme",
+                    "title": "Voice Acting",
                     "level": 2,
                     "order": 3,
-                    "description": "Diyaloglar seslendirilecek mi? Hangi dillerde?",
+                    "description": "Will dialogues be voice-acted? In which languages?",
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -410,7 +434,7 @@
         },
         {
             "id": "a65116fd-6c7f-4157-a6be-e87013450ec7",
-            "title": "Teknik Gereksinimler",
+            "title": "Technical Requirements",
             "level": 1,
             "order": 9,
             "description": "Describe the game engine and technical stack you will use.",
@@ -464,7 +488,7 @@
             "suggestedAnswers": [
                 "Premium (one-time purchase)",
                 "Free-to-Play",
-                "Abonelik",
+                "Subscription",
                 "DLC / Season Pass"
             ],
             "children": [
@@ -509,14 +533,18 @@
             "level": 1,
             "order": 11,
             "description": "The game's marketing plan and community-building strategy.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Focus on Steam wishlists, social media teasers, and influencer collaborations to build pre-launch hype.",
+                "Community-driven marketing via Discord, Reddit AMAs, and regular dev updates.",
+                "Targeted ads on platforms like YouTube, Twitch, and TikTok for reaching RPG audiences."
+            ],
             "children": [
                 {
                     "id": "e2c874fc-4388-4c2a-a57d-285ea804cdc6",
                     "title": "Target Market",
                     "level": 2,
                     "order": 1,
-                    "description": "Hangi pazarda rekabet edeceksiniz?",
+                    "description": "Which market will you compete in?",
                     "isExpanded": false,
                     "content": "",
                     "isCustom": false
@@ -552,7 +580,11 @@
             "level": 1,
             "order": 12,
             "description": "Timeline and milestones for the development process.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Pre-production (3-6 months), production (12-24 months), polish and launch.",
+                "Alpha in Q2 2026, beta in Q4 2026, target launch in 2027.",
+                "Milestones include vertical slice, content complete, and certification phases."
+            ],
             "children": [
                 {
                     "id": "b718ea8a-ef71-4da9-bd7d-8f626ec79fae",
@@ -594,7 +626,11 @@
             "level": 1,
             "order": 13,
             "description": "Team structure, roles, and budget planning.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Small indie team (programmer, artist, designer, writer) with outsourced audio and QA.",
+                "Core team of 5-8 members, expanding with freelancers for specific tasks.",
+                "Budget allocated for engine licenses, marketing, and contingency."
+            ],
             "children": [
                 {
                     "id": "affa8912-fa31-4e27-b98e-6978de15ea39",
@@ -637,11 +673,15 @@
             "level": 1,
             "order": 14,
             "description": "Risks the project may face and the mitigation plans.",
-            "suggestedAnswers": [],
+            "suggestedAnswers": [
+                "Technical risks: engine performance issues; market risks: competition from established RPGs.",
+                "Scope creep and team burnout; mitigated by clear milestones and regular reviews.",
+                "Funding delays or platform certification problems; contingency plans in place."
+            ],
             "children": [
                 {
                     "id": "2d7660a1-31e3-4fd3-a287-32e2ce309901",
-                    "title": "Teknik Riskler",
+                    "title": "Technical Risks",
                     "level": 2,
                     "order": 1,
                     "isExpanded": false,
@@ -681,7 +721,7 @@
                 "Colorblind support",
                 "Subtitle size setting",
                 "Control remapping",
-                "Zorluk seviyeleri"
+                "Difficulty levels"
             ],
             "children": [],
             "isExpanded": false,
@@ -697,8 +737,8 @@
             "suggestedAnswers": [
                 "English",
                 "Turkish",
-                "Almanca",
-                "Japonca",
+                "German",
+                "Japanese",
                 "Chinese (Simplified)"
             ],
             "children": [],
