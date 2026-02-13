@@ -1,0 +1,606 @@
+{
+    "id": "tpl-mmorpg",
+    "genreName": "MMORPG",
+    "description": "GDD template for MMORPGs (massively multiplayer, social systems, persistent world, economy, endgame loops)",
+    "nodes": [
+        {
+            "id": "1a2b3c4d-5e6f-7a8b-9c0d-1e2f3a4b5c6d",
+            "title": "Executive Summary",
+            "level": 1,
+            "order": 1,
+            "description": "High-level summary of the MMO project. Focus on the hook, the world, and why players will stay for years.",
+            "suggestedAnswers": [
+                "A high-fantasy 'Theme Park' MMO focusing on cinematic storytelling and instanced PvE raids.",
+                "A player-driven 'Sandbox' MMO where the economy, territory control, and politics are determined by guilds."
+            ],
+            "children": [
+                {
+                    "id": "2b3c4d5e-6f7a-8b9c-0d1e-2f3a4b5c6d7e",
+                    "title": "Elevator Pitch",
+                    "level": 2,
+                    "order": 1,
+                    "description": "The 1-2 sentence pitch. Define the fantasy and the scale.",
+                    "suggestedAnswers": [
+                        "World of Warcraft meets Stardew Valley: A combat-lite social MMO focused on crafting, housing, and community building.",
+                        "A hardcore sci-fi PvP MMO with full loot drop, single-shard server architecture, and player-governed solar systems."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "3c4d5e6f-7a8b-9c0d-1e2f-3a4b5c6d7e8f",
+                    "title": "Core Concept (USP)",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Unique Selling Point. What distinguishes this from existing titans (WoW, FFXIV, ESO)?",
+                    "suggestedAnswers": [
+                        "Our USP is the 'Classless System': players build custom classes by mixing abilities from any weapon tree.",
+                        "We focus on 'Horizontal Progression': gear doesn't get strictly stronger, but offers more tactical options."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "4d5e6f7a-8b9c-0d1e-2f3a-4b5c6d7e8f9a",
+            "title": "Game Overview",
+            "level": 1,
+            "order": 2,
+            "description": "Define the sub-genre, platform, and target demographic.",
+            "suggestedAnswers": [
+                "Standard Tab-Target MMORPG for PC.",
+                "Action Combat Cross-Platform MMO (PC + Mobile + Console)."
+            ],
+            "children": [
+                {
+                    "id": "5e6f7a8b-9c0d-1e2f-3a4b-5c6d7e8f9a0b",
+                    "title": "Sub-Genre",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Theme Park, Sandbox, or Hybrid?",
+                    "suggestedAnswers": [
+                        "Theme Park (Curated content, dungeons, raids, linear progression)",
+                        "Sandbox (Emergent gameplay, player economy, territory wars)",
+                        "Survival MMO (Crafting focus, base building, hunger mechanics)",
+                        "Gacha MMO (Hero collection focus, mobile-first design)"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "6f7a8b9c-0d1e-2f3a-4b5c-6d7e8f9a0b1c",
+                    "title": "Target Audience",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Who are you targeting? 'Hardcore' raiders, 'Casual' socializers, or PvP competitors?",
+                    "suggestedAnswers": [
+                        "Bartle Type: Achievers & Killers (Competitive PvP/Raiding focus)",
+                        "Bartle Type: Socializers & Explorers (RP focus, housing, fashion)",
+                        "Casual mobile players looking for auto-play progression"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "7a8b9c0d-1e2f-3a4b-5c6d-7e8f9a0b1c2d",
+                    "title": "Gameplay Flow",
+                    "level": 2,
+                    "order": 3,
+                    "description": "The loop from login to logout.",
+                    "suggestedAnswers": [
+                        "Login -> Daily Quests -> Dungeon Queue -> Crafting/Trading -> Log out",
+                        "Login -> Check Territory Status -> Gather Resources -> Guild PvP Event -> Distribute Loot"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "8b9c0d1e-2f3a-4b5c-6d7e-8f9a0b1c2d3e",
+            "title": "World & Narrative",
+            "level": 1,
+            "order": 3,
+            "description": "The setting, lore, and how the story is delivered in a multiplayer environment.",
+            "suggestedAnswers": [
+                "A post-apocalyptic sci-fi world where factions fight over alien technology.",
+                "High fantasy realm recovering from a cataclysm; players are the rebuilders."
+            ],
+            "children": [
+                {
+                    "id": "9c0d1e2f-3a4b-5c6d-7e8f-9a0b1c2d3e4f",
+                    "title": "World Lore",
+                    "level": 2,
+                    "order": 1,
+                    "description": "History, geography, and factions.",
+                    "suggestedAnswers": [
+                        "Two major warring factions (Red vs Blue) define the world structure.",
+                        "A shattered world consisting of floating islands (Zones) connected by airships."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "0d1e2f3a-4b5c-6d7e-8f9a-0b1c2d3e4f5g",
+                    "title": "Quest Structure",
+                    "level": 2,
+                    "order": 2,
+                    "description": "How quests work: Main Scenario, Side Quests, Dynamic Events.",
+                    "suggestedAnswers": [
+                        "Main Scenario Quest (MSQ) is mandatory to unlock zones/features.",
+                        "Dynamic Public Events (FATEs) that anyone nearby can join instantly.",
+                        "Player-generated contracts (bounties, delivery orders) instead of NPC quests."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "1e2f3a4b-5c6d-7e8f-9a0b-1c2d3e4f5g6h",
+            "title": "Character & Classes",
+            "level": 1,
+            "order": 4,
+            "description": "The player's avatar, class systems, and customization.",
+            "suggestedAnswers": [
+                "Holy Trinity System (Tank, Healer, DPS classes).",
+                "Classless System (Wear plate armor but use magic; skills depend on gear)."
+            ],
+            "children": [
+                {
+                    "id": "2f3a4b5c-6d7e-8f9a-0b1c-2d3e4f5g6h7i",
+                    "title": "Class Archetypes",
+                    "level": 2,
+                    "order": 1,
+                    "description": "List the classes or skill trees available.",
+                    "suggestedAnswers": [
+                        "Warrior (Tank), Mage (Ranged DPS), Priest (Healer), Rogue (Melee DPS)",
+                        "Skill Trees: Pyromancy, Archery, Smithing, Stealth (Mix and match)"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "3a4b5c6d-7e8f-9a0b-1c2d-3e4f5g6h7i8j",
+                    "title": "Character Customization",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Visual customization options (crucial for MMO identity).",
+                    "suggestedAnswers": [
+                        "Deep character creator (sliders for face/body).",
+                        "Race options with racial passives (e.g., Elves get +Mana, Orcs get +Str).",
+                        "Transmogrification (changing gear appearance without changing stats)."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "4b5c6d7e-8f9a-0b1c-2d3e-4f5g6h7i8j9k",
+            "title": "Gameplay Mechanics",
+            "level": 1,
+            "order": 5,
+            "description": "Combat, movement, and interaction rules.",
+            "suggestedAnswers": [
+                "Tab-target combat with global cooldowns (GCD) and rotations.",
+                "Action combat with active dodging, aiming, and animation canceling."
+            ],
+            "children": [
+                {
+                    "id": "5c6d7e8f-9a0b-1c2d-3e4f-5g6h7i8j9k0l",
+                    "title": "Combat System",
+                    "level": 2,
+                    "order": 1,
+                    "description": "The mechanics of fighting PvE and PvP enemies.",
+                    "suggestedAnswers": [
+                        "Tab-Targeting (Standard MMO style, strategic)",
+                        "Hybrid (Action camera but lock-on skills)",
+                        "True Action (Hitboxes, manual aim, physics-based)"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "6d7e8f9a-0b1c-2d3e-4f5g-6h7i8j9k0l1m",
+                    "title": "Progression Systems",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Leveling, Gear Score, Reputation grind.",
+                    "suggestedAnswers": [
+                        "Level 1-60 XP grind -> Gear Score grind at endgame.",
+                        "Horizontal Progression: Unlock varied skills/builds rather than raw stats.",
+                        "Account-wide progression (Achievements/Collections shared across alts)."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "7e8f9a0b-1c2d-3e4f-5g6h-7i8j9k0l1m2n",
+                    "title": "Death Penalties",
+                    "level": 2,
+                    "order": 3,
+                    "description": "What happens when a player dies?",
+                    "suggestedAnswers": [
+                        "Softcore: Durability loss + Respawn at nearest waypoint.",
+                        "Midcore: XP debt or currency loss.",
+                        "Hardcore: Full inventory drop (lootable by other players)."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "8f9a0b1c-2d3e-4f5g-6h7i-8j9k0l1m2n3o",
+            "title": "Social & Guild Systems",
+            "level": 1,
+            "order": 6,
+            "description": "The 'Massively Multiplayer' aspect. How players interact and organize.",
+            "suggestedAnswers": [
+                "Guilds are central: they own territory, tax players, and build cities.",
+                "Social focuses on matchmaking: Dungeon Finder, Raid Finder, Party tools."
+            ],
+            "children": [
+                {
+                    "id": "9a0b1c2d-3e4f-5g6h-7i8j-9k0l1m2n3o4p",
+                    "title": "Guild Features",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Guild housing, banks, perks, and leveling.",
+                    "suggestedAnswers": [
+                        "Guild Halls (instanced meeting spots with buff banners).",
+                        "Guild vs Guild (GvG) warfare declarations.",
+                        "Guild leveling system unlocking extra bank slots and capes."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "0b1c2d3e-4f5g-6h7i-8j9k-0l1m2n3o4p5q",
+                    "title": "Communication",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Chat channels, Voice chat, Mail system.",
+                    "suggestedAnswers": [
+                        "Proximity Voice Chat (for immersion/RP).",
+                        "Global / Zone / Guild / Party text channels.",
+                        "Emote system with animations."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "1c2d3e4f-5g6h-7i8j-9k0l-1m2n3o4p5q6r",
+            "title": "Economy & Trade",
+            "level": 1,
+            "order": 7,
+            "description": "How value moves through the game. Essential for long-term health.",
+            "suggestedAnswers": [
+                "Player-driven economy: Mobs drop materials, players craft ALL gear.",
+                "Developer-controlled economy: Best gear drops from bosses (Bind on Pickup)."
+            ],
+            "children": [
+                {
+                    "id": "2d3e4f5g-6h7i-8j9k-0l1m-2n3o4p5q6r7s",
+                    "title": "Trading Venues",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Auction House, Player Shops, Direct Trade.",
+                    "suggestedAnswers": [
+                        "Centralized Global Auction House.",
+                        "Regional Marketplaces (items must be transported physically).",
+                        "Player Stalls (afk selling in town squares)."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "3e4f5g6h-7i8j-9k0l-1m2n-3o4p5q6r7s8t",
+                    "title": "Crafting & Gathering",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Professions and resource acquisition.",
+                    "suggestedAnswers": [
+                        "Gathering: Mining, Herbalism, Skinning, Fishing.",
+                        "Crafting: Blacksmithing, Alchemy, Tailoring, Enchanting.",
+                        "Minigame-based crafting (skill/timing) vs Menu-based (instant)."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "4f5g6h7i-8j9k-0l1m-2n3o-4p5q6r7s8t9u",
+                    "title": "Currency Sinks",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Mechanisms to remove gold from the economy to prevent inflation.",
+                    "suggestedAnswers": [
+                        "Repair bills, Auction House tax, Travel costs.",
+                        "Luxury items (Mounts, Housing) with high vendor prices.",
+                        "Consumable requirements for Raids (potions/food)."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "5g6h7i8j-9k0l-1m2n-3o4p-5q6r7s8t9u0v",
+            "title": "Content: PvE & PvP",
+            "level": 1,
+            "order": 8,
+            "description": "The activities players engage in.",
+            "suggestedAnswers": [
+                "PvE Focused: Dungeons, Raids, World Bosses.",
+                "PvP Focused: Arenas, Battlegrounds, Open World Ganking."
+            ],
+            "children": [
+                {
+                    "id": "6h7i8j9k-0l1m-2n3o-4p5q-6r7s8t9u0v1w",
+                    "title": "Instanced Content (Dungeons/Raids)",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Group size, difficulty tiers, and mechanics.",
+                    "suggestedAnswers": [
+                        "5-man Dungeons (Normal/Heroic/Mythic).",
+                        "20-man Raids (Weekly lockout, high coordination).",
+                        "Solo Dungeons / Delves."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "7i8j9k0l-1m2n-3o4p-5q6r-7s8t9u0v1w2x",
+                    "title": "PvP Modes",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Competitive modes.",
+                    "suggestedAnswers": [
+                        "Instanced Arenas (2v2, 3v3) with rating ladders.",
+                        "Large-scale Battlegrounds (Capture the Flag, Domination).",
+                        "Open World PvP zones / Sieges."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "8j9k0l1m-2n3o-4p5q-6r7s-8t9u0v1w2x3y",
+            "title": "Endgame Loop",
+            "level": 1,
+            "order": 9,
+            "description": "What players do after reaching max level (The 'Elder Game').",
+            "suggestedAnswers": [
+                "Gear Treadmill: Farm current tier raid to prepare for next tier.",
+                "Fashion/Collection: Farming rare mounts, skins, and housing items.",
+                "Political: Gaining control of server territories and cities."
+            ],
+            "children": [
+                {
+                    "id": "9k0l1m2n-3o4p-5q6r-7s8t-9u0v1w2x3y4z",
+                    "title": "Daily/Weekly Routine",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Activities that reset on a timer to retain users.",
+                    "suggestedAnswers": [
+                        "Daily login rewards.",
+                        "Weekly Raid lockouts.",
+                        "Weekly currency caps (e.g., Valor points)."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "0l1m2n3o-4p5q-6r7s-8t9u-0v1w2x3y4z5a",
+            "title": "Technical Architecture",
+            "level": 1,
+            "order": 10,
+            "description": "Server structure and networking.",
+            "suggestedAnswers": [
+                "Sharded Servers (US-East-1, EU-West-1) with distinct populations.",
+                "Megaserver (Everyone on one logical realm, heavily phased/layered)."
+            ],
+            "children": [
+                {
+                    "id": "1m2n3o4p-5q6r-7s8t-9u0v-1w2x3y4z5a6b",
+                    "title": "Server Structure",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Shards vs. Channels vs. Megaserver.",
+                    "suggestedAnswers": [
+                        "Traditional Realms (Cross-realm grouping allowed).",
+                        "Single Shard (EVE Online style).",
+                        "Instanced Zones (Towns are multiplayer, wild is solo/party only)."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "2n3o4p5q-6r7s-8t9u-0v1w-2x3y4z5a6b7c",
+                    "title": "Anti-Cheat & Security",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Protection against bots and RMT (Real Money Trading).",
+                    "suggestedAnswers": [
+                        "Server-side authority for movement and combat.",
+                        "Heuristic bot detection.",
+                        "Kernel-level anti-cheat (e.g., Easy Anti-Cheat)."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "3o4p5q6r-7s8t-9u0v-1w2x-3y4z5a6b7c8d",
+            "title": "Monetization Model",
+            "level": 1,
+            "order": 11,
+            "description": "How the game makes money (Subscription, F2P, B2P).",
+            "suggestedAnswers": [
+                "Subscription ($15/month) + Box Price.",
+                "Free to Play (F2P) + Cosmetic Cash Shop.",
+                "Buy to Play (B2P) + Optional Subscription (ESO Plus)."
+            ],
+            "children": [
+                {
+                    "id": "4p5q6r7s-8t9u-0v1w-2x3y-4z5a6b7c8d9e",
+                    "title": "Cash Shop",
+                    "level": 2,
+                    "order": 1,
+                    "description": "What is sold for real money?",
+                    "suggestedAnswers": [
+                        "Cosmetics only (Skins, Mounts, Pets).",
+                        "Convenience (Inventory slots, XP boosters, Level skips).",
+                        "Battle Pass (Seasonal reward track)."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "5q6r7s8t-9u0v-1w2x-3y4z-5a6b7c8d9e0f",
+                    "title": "Pay-to-Win boundaries",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Explicit rules on what will NEVER be sold.",
+                    "suggestedAnswers": [
+                        "No selling best-in-slot gear.",
+                        "No selling gold directly.",
+                        "No selling upgrade materials for endgame gear."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "6r7s8t9u-0v1w-2x3y-4z5a-6b7c8d9e0f1g",
+            "title": "Live Operations (LiveOps)",
+            "level": 1,
+            "order": 12,
+            "description": "Plan for post-launch content updates.",
+            "suggestedAnswers": [
+                "Major expansion every 2 years.",
+                "Content patches (new dungeon/zone) every 3-4 months.",
+                "Seasonal Events (Halloween, Christmas, Summer Festival)."
+            ],
+            "children": [],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "7s8t9u0v-1w2x-3y4z-5a6b-7c8d9e0f1g2h",
+            "title": "Risk Analysis",
+            "level": 1,
+            "order": 13,
+            "description": "Specific risks for MMORPGs.",
+            "suggestedAnswers": [
+                "Content Drought: Players consume content faster than we create it.",
+                "Economy collapse due to inflation or exploits.",
+                "Server instability on launch day."
+            ],
+            "children": [
+                {
+                    "id": "8t9u0v1w-2x3y-4z5a-6b7c-8d9e0f1g2h3i",
+                    "title": "Mitigation Plans",
+                    "level": 2,
+                    "order": 1,
+                    "description": "How to handle these risks.",
+                    "suggestedAnswers": [
+                        "Procedurally generated side-content (Infinite Dungeons) to fill gaps.",
+                        "Queue systems and dynamic layering for launch load.",
+                        "Strict RMT monitoring tools."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "9u0v1w2x-3y4z-5a6b-7c8d-9e0f1g2h3i4j",
+            "title": "References",
+            "level": 1,
+            "order": 14,
+            "description": "Inspirations.",
+            "suggestedAnswers": [
+                "World of Warcraft (Raids, Tab-targeting smoothness)",
+                "Final Fantasy XIV (Story integration, Job system)",
+                "EVE Online / Albion Online (Economy, Sandbox)",
+                "Guild Wars 2 (Horizontal progression, Dynamic events)"
+            ],
+            "children": [],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        }
+    ]
+}
