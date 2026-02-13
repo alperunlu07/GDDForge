@@ -36,8 +36,13 @@ export default function HelperCard({ node, onChipClick }: HelperCardProps) {
                         {node.suggestedAnswers.map((answer, idx) => (
                             <button
                                 key={idx}
+                                type="button"
                                 className="chip"
-                                onClick={() => onChipClick(answer)}
+                                onClick={(e) => {
+                                    e.preventDefault();
+                                    e.stopPropagation();
+                                    onChipClick(answer);
+                                }}
                                 title="Click to insert into the editor"
                             >
                                 {answer}

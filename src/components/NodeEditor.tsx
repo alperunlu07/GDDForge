@@ -331,8 +331,13 @@ export default function NodeEditor({
                         {node.suggestedAnswers.map((answer, idx) => (
                             <button
                                 key={idx}
+                                type="button"
                                 className="chip"
-                                onClick={() => onChipClick(node.id, answer)}
+                                onClick={(e) => {
+                                    e.preventDefault();
+                                    e.stopPropagation();
+                                    onChipClick(node.id, answer);
+                                }}
                                 title="Click to insert into the editor"
                             >
                                 {answer}
