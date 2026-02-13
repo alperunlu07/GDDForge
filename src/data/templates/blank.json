@@ -1,0 +1,19 @@
+{
+    "id": "tpl-blank",
+    "genreName": "Blank Template",
+    "description": "Create your own GDD from scratch",
+    "nodes": [
+        {
+            "id": "node-blank-root",
+            "title": "Project Title",
+            "level": 1,
+            "order": 1,
+            "description": "Enter your project's name and a short description.",
+            "content": "",
+            "children": [],
+            "isExpanded": true,
+            "isCustom": false,
+            "suggestedAnswers": []
+        }
+    ]
+}

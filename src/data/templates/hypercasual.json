@@ -1,0 +1,616 @@
+{
+    "id": "tpl-hypercasual-basic",
+    "genreName": "Hypercasual (Basic)",
+    "description": "A short, practical GDD template for hypercasual games (MVP-focused).",
+    "nodes": [
+        {
+            "id": "node-executive-summary",
+            "title": "Executive Summary",
+            "level": 1,
+            "order": 1,
+            "description": "One-paragraph game summary: genre, core feel, main goal, and why it's fun.",
+            "suggestedAnswers": [
+                "This game delivers [core action] in fast 30–90 second sessions with [one-finger] controls.",
+                "The player increases their score by passing through [obstacles] to reach the [main goal]."
+            ],
+            "children": [
+                {
+                    "id": "node-elevator-pitch",
+                    "title": "Elevator Pitch",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Describe the game in 1–2 sentences.",
+                    "suggestedAnswers": [
+                        "A [genre] experience controlled with [one finger], where you chase high scores in short runs that vary every attempt."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-unique-hook",
+                    "title": "Unique Hook",
+                    "level": 2,
+                    "order": 2,
+                    "description": "A one-sentence feature that sets the game apart.",
+                    "suggestedAnswers": [
+                        "Thanks to the [mechanic] that changes every 10 seconds, the pace keeps ramping up."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-target-audience",
+                    "title": "Target Audience",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Target audience and platform assumptions.",
+                    "suggestedAnswers": [
+                        "Mobile casual players (13+), people who like short sessions, and those looking for quick-to-learn mechanics."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "node-core-loop",
+            "title": "Core Loop",
+            "level": 1,
+            "order": 2,
+            "description": "The main loop the player repeats in a single run.",
+            "suggestedAnswers": [
+                "Start → Control → Dodge obstacles → Earn reward/score → Lose/Finish → Try again"
+            ],
+            "children": [
+                {
+                    "id": "node-player-actions",
+                    "title": "Player Actions",
+                    "level": 2,
+                    "order": 1,
+                    "description": "The player's core actions (at most 1–3).",
+                    "suggestedAnswers": [
+                        "Swipe left/right, jump, and a timed tap to boost."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-win-lose",
+                    "title": "Win / Lose Conditions",
+                    "level": 2,
+                    "order": 2,
+                    "description": "When does a run end? What is the success criterion?",
+                    "suggestedAnswers": [
+                        "Lose on collision; complete the run by reaching a certain distance; earn score and coins."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-session-length",
+                    "title": "Session Length",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Average run duration and target metrics.",
+                    "suggestedAnswers": [
+                        "30–90 seconds per run; the core mechanic must be 100% understood within the first 10 seconds."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "node-controls-camera",
+            "title": "Controls & Camera",
+            "level": 1,
+            "order": 3,
+            "description": "Input scheme, camera behavior, and feel.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "node-input-scheme",
+                    "title": "Input Scheme",
+                    "level": 2,
+                    "order": 1,
+                    "description": "One finger? Tap/hold/swipe? Sensitivity?",
+                    "suggestedAnswers": [
+                        "Swipe for horizontal movement, tap to jump; hold to slow down (optional)."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-camera",
+                    "title": "Camera",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Camera type (follow, fixed, rail) and FOV/offset approach.",
+                    "suggestedAnswers": [
+                        "Follow camera + slight look-ahead; small FOV increase during fast acceleration."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "node-gameplay-systems",
+            "title": "Gameplay Systems",
+            "level": 1,
+            "order": 4,
+            "description": "Systems such as obstacles, power-ups, and the difficulty curve.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "node-obstacles",
+                    "title": "Obstacles & Hazards",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Obstacle types and behaviors.",
+                    "suggestedAnswers": [
+                        "Static wall, moving barrier, timed closing gate, speed-up/slow-down floor."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-powerups",
+                    "title": "Power-ups",
+                    "level": 2,
+                    "order": 2,
+                    "description": "1–3 simple, easy-to-understand power-ups.",
+                    "suggestedAnswers": [
+                        "Shield (one-hit forgiveness), magnet (coin pickup), boost (3 seconds of speed)."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-difficulty-curve",
+                    "title": "Difficulty Curve",
+                    "level": 2,
+                    "order": 3,
+                    "description": "How does difficulty scale? (speed, density, variation)",
+                    "suggestedAnswers": [
+                        "Every 15 seconds: speed +5%, obstacle density increases, and a new obstacle type is added at second 45."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "node-level-design",
+            "title": "Level Design",
+            "level": 1,
+            "order": 5,
+            "description": "Level structure, tutorial, and procedural vs. handcrafted decisions.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "node-level-structure",
+                    "title": "Level Structure",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Endless or level-based? What is the run objective?",
+                    "suggestedAnswers": [
+                        "Endless runner; goal: maximum distance + coins."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-tutorial",
+                    "title": "Tutorialization",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Teaching plan for the first 10–20 seconds.",
+                    "suggestedAnswers": [
+                        "Swipe hint before the first obstacle; a short tooltip after the first power-up; keep UI minimal."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-content-variety",
+                    "title": "Content Variety",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Variation sources that increase replayability.",
+                    "suggestedAnswers": [
+                        "Random obstacle layouts, daily quests, different theme skins."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "node-ui-ux",
+            "title": "UI / UX",
+            "level": 1,
+            "order": 6,
+            "description": "HUD, menus, feedback, and user flow.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "node-hud",
+                    "title": "HUD",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Minimum on-screen elements.",
+                    "suggestedAnswers": [
+                        "Score, coins, pause; short pop-ups for feedback."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-menus-flow",
+                    "title": "Menus & Flow",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Start → gameplay → results → retry loop.",
+                    "suggestedAnswers": [
+                        "Splash → Main → Run → Result (Retry/Continue) → Main."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-feedback",
+                    "title": "Feedback",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Instant feedback with VFX/SFX/haptics.",
+                    "suggestedAnswers": [
+                        "On coin pickup: pop + short vibration; on collision: screen shake + red flash."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "node-art-direction",
+            "title": "Art Direction",
+            "level": 1,
+            "order": 7,
+            "description": "Visual style, theme, UI language, and production scope.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "node-art-style",
+                    "title": "Style",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Style choices and references.",
+                    "suggestedAnswers": [
+                        "Low-poly / flat-shaded, high contrast, readable silhouettes."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-vfx",
+                    "title": "VFX",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Minimal ama tatmin edici efektler.",
+                    "suggestedAnswers": [
+                        "Trail, hit spark, coin burst, speed lines."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "node-audio",
+            "title": "Audio",
+            "level": 1,
+            "order": 8,
+            "description": "Approach to music, SFX, and haptics.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "node-music",
+                    "title": "Music",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Loop music and tempo decision.",
+                    "suggestedAnswers": [
+                        "Short, energetic loop; add layers during intense moments."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-sfx",
+                    "title": "SFX",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Ana aksiyonlara SFX listesi.",
+                    "suggestedAnswers": [
+                        "Tap, jump, land, coin, power-up, hit, fail."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "node-monetization",
+            "title": "Monetization & Ads",
+            "level": 1,
+            "order": 9,
+            "description": "Ads + optional IAP strategy for hypercasual.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "node-ads-strategy",
+                    "title": "Ads Strategy",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Plan for using rewarded / interstitial / banner ads.",
+                    "suggestedAnswers": [
+                        "Interstitial: end of run (frequency cap). Rewarded: continue + bonus coins."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-iap",
+                    "title": "IAP (Optional)",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Remove Ads pack, starter pack, etc.",
+                    "suggestedAnswers": [
+                        "Remove Ads + 5,000 coins; low-priced starter pack."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "node-analytics-liveops",
+            "title": "Analytics & Live Ops",
+            "level": 1,
+            "order": 10,
+            "description": "KPIs, event schema, and A/B test plan.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "node-kpis",
+                    "title": "KPIs",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Key metrics to track.",
+                    "suggestedAnswers": [
+                        "D1/D7 retention, session length, ad impressions/user, ARPDAU, CPI hedefleri."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-events",
+                    "title": "Event Tracking",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Critical events to log.",
+                    "suggestedAnswers": [
+                        "run_start, run_end, fail_reason, ad_shown, rewarded_claimed, tutorial_step."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-ab-tests",
+                    "title": "A/B Tests",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Variables to test.",
+                    "suggestedAnswers": [
+                        "Interstitial frequency, rewarded-continue offer, tutorial hint density."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "node-technical",
+            "title": "Technical",
+            "level": 1,
+            "order": 11,
+            "description": "Platform, performans hedefi, build pipeline ve riskli teknik noktalar.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "node-platforms",
+                    "title": "Platforms",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Target devices and minimum requirements.",
+                    "suggestedAnswers": [
+                        "Android/iOS; target low-to-mid devices; prioritize 60 FPS."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-performance-targets",
+                    "title": "Performance Targets",
+                    "level": 2,
+                    "order": 2,
+                    "description": "FPS, load time, memory budget, etc.",
+                    "suggestedAnswers": [
+                        "60 FPS; cold start < 8 s; memory < 300 MB (target)."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-build-release",
+                    "title": "Build & Release",
+                    "level": 2,
+                    "order": 3,
+                    "description": "CI/CD, testing, and store processes.",
+                    "suggestedAnswers": [
+                        "Weekly internal build; soft-launch countries; target 99%+ crash-free sessions."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "node-production",
+            "title": "Production",
+            "level": 1,
+            "order": 12,
+            "description": "Schedule, tasks, risks, and responsibilities.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "node-milestones",
+                    "title": "Milestones",
+                    "level": 2,
+                    "order": 1,
+                    "description": "MVP → soft launch → global.",
+                    "suggestedAnswers": [
+                        "MVP (2-4 hafta) → KPI test (2-4 hafta) → content polish (2-6 hafta)."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-risks",
+                    "title": "Risks",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Key risks and mitigation plan.",
+                    "suggestedAnswers": [
+                        "If retention is low: iterate on tutorial and core loop; if CPI is high: creative testing + store page optimization."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "node-team-roles",
+                    "title": "Team & Roles",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Who does what? (minimum team)",
+                    "suggestedAnswers": [
+                        "1 dev, 1 artist, 1 UA/marketing; outsource SFX/VFX (optional)."
+                    ],
+                    "children": [],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        }
+    ]
+}

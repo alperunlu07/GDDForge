@@ -1,0 +1,760 @@
+{
+    "id": "tpl-rpg",
+    "genreName": "RPG",
+    "description": "Comprehensive GDD template for role-playing games",
+    "nodes": [
+        {
+            "id": "e5b62965-8640-4312-bb9e-b6fb05b7026e",
+            "title": "Executive Summary",
+            "level": 1,
+            "order": 1,
+            "description": "Summarize your game in a single paragraph. It should be the summary of your pitch.",
+            "suggestedAnswers": [
+                "This game delivers a [genre] experience by bringing players together with [core mechanic].",
+                "Players, as [main character], will pursue the [main goal]."
+            ],
+            "children": [
+                {
+                    "id": "597442af-f930-42df-bbca-43cb79c07429",
+                    "title": "Elevator Pitch",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Explain your game in 1–2 sentences. Imagine you're pitching to an investor in an elevator.",
+                    "suggestedAnswers": [
+                        "Imagine [action] in a world filled with [unique feature]."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "789ea95a-ac65-4cff-9e1e-ef0b43b4acf1",
+                    "title": "Core Concept",
+                    "level": 2,
+                    "order": 2,
+                    "description": "What is the game's core idea and unique selling point (USP)?",
+                    "suggestedAnswers": [
+                        "The biggest difference that sets our game apart from competitors..."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "f920405f-b028-4691-8e62-ec65ef5af440",
+            "title": "Game Overview",
+            "level": 1,
+            "order": 2,
+            "description": "Define the game's overall genre, platform, and target audience.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "b9d73f93-00e9-4cef-a1e0-84f2a42c3513",
+                    "title": "Genre",
+                    "level": 2,
+                    "order": 1,
+                    "description": "What are your game's main and sub-genres?",
+                    "suggestedAnswers": [
+                        "Action RPG",
+                        "Turn-Based RPG",
+                        "MMORPG",
+                        "Tactical RPG"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "08ff0cf0-c723-48d5-9694-c38f4d0ee980",
+                    "title": "Target Platform",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Which platforms will the game release on?",
+                    "suggestedAnswers": [
+                        "PC (Steam)",
+                        "PlayStation 5",
+                        "Xbox Series X/S",
+                        "Nintendo Switch",
+                        "Mobile (iOS/Android)"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "b87ba596-6879-4df8-9614-49a374dfe54e",
+                    "title": "Target Audience",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Who will play your game? Age range and player profile.",
+                    "suggestedAnswers": [
+                        "Hardcore RPG fans (ages 18–35)",
+                        "Casual oyuncular (12+)",
+                        "JRPG enthusiasts"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "7f2ecc42-cbe9-4d24-805f-17f562c11c73",
+                    "title": "Gameplay Flow Summary",
+                    "level": 2,
+                    "order": 4,
+                    "description": "Describe the player's experience in a typical session.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "7a8c30aa-d24a-48d2-9cb0-f9f4cc2926fc",
+            "title": "Story and Narrative",
+            "level": 1,
+            "order": 3,
+            "description": "Detail the game's story world, characters, and narrative flow.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "80ddf422-76ea-4177-9a3c-02bc59187fb4",
+                    "title": "World (Lore)",
+                    "level": 2,
+                    "order": 1,
+                    "description": "The game universe's history, rules, and atmosphere.",
+                    "suggestedAnswers": [
+                        "The game takes place in [place] during [time period]..."
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "fb0fdf48-b298-4426-b2ff-814b56458af8",
+                    "title": "Main Story",
+                    "level": 2,
+                    "order": 2,
+                    "description": "The beginning, development, and ending of the main story arc.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "8092c796-9d4c-481b-8c31-0a9bc3478b0f",
+                    "title": "Karakterler",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Detailed profiles of main and supporting characters.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "f62afef0-503a-4541-8fb4-f13652dc484a",
+                    "title": "Side Quests",
+                    "level": 2,
+                    "order": 4,
+                    "description": "Structure and examples of optional quests.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "1cfc827c-694e-428c-bdc7-3e9cfad3a750",
+            "title": "Gameplay Mechanics",
+            "level": 1,
+            "order": 4,
+            "description": "Detail the game's core mechanics and player interactions.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "4005eb5d-0150-4b49-a0aa-6d70305ea48e",
+                    "title": "Core Mechanics",
+                    "level": 2,
+                    "order": 1,
+                    "description": "The core mechanics the player will use constantly.",
+                    "suggestedAnswers": [
+                        "Combat system",
+                        "Exploration",
+                        "Puzzle solving",
+                        "Dialogue & choices"
+                    ],
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "6fe663c9-5e75-4969-b5a6-5920b2092e42",
+                    "title": "Combat System",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Detailed explanation of how combat works.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "af61d25c-4d10-434c-bd22-d86cfe952660",
+                    "title": "Progression System",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Leveling up, experience points, skill trees.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "adbba0a1-9322-4612-b6b7-81eb77222d29",
+                    "title": "Inventory & Item System",
+                    "level": 2,
+                    "order": 4,
+                    "description": "Item collection, crafting, and trading mechanics.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "067e0309-c58e-4972-aacf-394a52179e94",
+            "title": "Level Design",
+            "level": 1,
+            "order": 5,
+            "description": "Explain the structure of the game world and the level design principles.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "0b8581a7-65f2-4a04-8ee0-134a8982a70e",
+                    "title": "World Map",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Overall world structure (open world, linear, hub-based).",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "12372218-ed56-4c65-a502-11be0a09a0c5",
+                    "title": "Area / Level List",
+                    "level": 2,
+                    "order": 2,
+                    "description": "A short description and key features of each area.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "f32d3147-1d85-4cc1-9cf1-d5589b214ed7",
+                    "title": "Puzzle Design",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Puzzle types and difficulty levels.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "f89d599b-af0a-48df-8396-e5824cf86171",
+            "title": "User Interface (UI)",
+            "level": 1,
+            "order": 6,
+            "description": "Design of in-game menus, HUD, and UI flows.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "e10f075b-ef11-4e5f-af22-8cfab51f8da5",
+                    "title": "HUD Design",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Information shown on-screen during gameplay.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "3965eb63-619c-47ae-af92-9edea715c4da",
+                    "title": "Menu Flow",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Structure of menus such as the main menu, settings, inventory, etc.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "1f90cb64-78a8-450f-b799-edd7e1eaae14",
+                    "title": "UX Prensipleri",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Accessibility and user experience guidelines.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "fe6e081b-8b1f-4b05-a649-76cf1652cc19",
+            "title": "Art and Visual Style",
+            "level": 1,
+            "order": 7,
+            "description": "Define the game's visual identity and art direction.",
+            "suggestedAnswers": [
+                "Stilize (Cel-shaded)",
+                "Realistic",
+                "Pixel Art",
+                "Low-Poly"
+            ],
+            "children": [
+                {
+                    "id": "4ec2c97f-dc05-47b7-9c16-8a676502b976",
+                    "title": "Art Direction",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Overall visual mood and color palette.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "28115ea5-609f-4a7e-b887-d589f0d98923",
+                    "title": "Character Design",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Character models and animation style.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "4409a4c9-cd03-4fda-b9e3-8c9938956de8",
+                    "title": "Environment Design",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Visual approach for the world and environmental elements.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "ff9ecd8a-6de6-4ea5-bc38-cde5ddc70789",
+            "title": "Audio and Music",
+            "level": 1,
+            "order": 8,
+            "description": "Describe the plan for sound effects, music, and voice-over.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "ee0cfa2a-2f7d-443d-b3f9-8b4a1d8513cc",
+                    "title": "Music Style",
+                    "level": 2,
+                    "order": 1,
+                    "description": "The game's music genre and mood.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "ce5548a1-022d-4ab6-b128-7c54e1370e23",
+                    "title": "Sound Effects",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Ambient audio, combat audio, UI sounds.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "bc352cf2-cb23-4611-ab31-fa46469880ba",
+                    "title": "Seslendirme",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Diyaloglar seslendirilecek mi? Hangi dillerde?",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "a65116fd-6c7f-4157-a6be-e87013450ec7",
+            "title": "Teknik Gereksinimler",
+            "level": 1,
+            "order": 9,
+            "description": "Describe the game engine and technical stack you will use.",
+            "suggestedAnswers": [
+                "Unreal Engine 5",
+                "Unity",
+                "Godot",
+                "Custom Engine"
+            ],
+            "children": [
+                {
+                    "id": "35807bc7-ef6d-4c5c-9dda-9cfd0dcc566c",
+                    "title": "Game Engine",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Which engine will be used, and why?",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "6502cdff-7c97-4acf-a485-6f9ce97bb4e3",
+                    "title": "Minimum / Recommended System Requirements",
+                    "level": 2,
+                    "order": 2,
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "fdeeb505-544c-4102-a0e5-3a58b55b8504",
+                    "title": "Networking",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Network architecture if there are multiplayer features.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "ed8c00b5-abc3-4d6e-9c95-07f349c40121",
+            "title": "Monetization",
+            "level": 1,
+            "order": 10,
+            "description": "The game's revenue model and pricing strategy.",
+            "suggestedAnswers": [
+                "Premium (one-time purchase)",
+                "Free-to-Play",
+                "Abonelik",
+                "DLC / Season Pass"
+            ],
+            "children": [
+                {
+                    "id": "ef696602-438a-4255-bc26-64079a8cf360",
+                    "title": "Revenue Model",
+                    "level": 2,
+                    "order": 1,
+                    "description": "What is the primary revenue source?",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "58b25492-9b2c-4999-ac48-9f1b73433f03",
+                    "title": "In-Game Purchases",
+                    "level": 2,
+                    "order": 2,
+                    "description": "If there are microtransactions, what do they include?",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "8d8f6702-7fd2-43ce-a856-49246f47ab60",
+                    "title": "DLC Plan",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Plans for additional content.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "3dd5b538-9853-407c-8938-6e332f80eaa9",
+            "title": "Marketing Strategy",
+            "level": 1,
+            "order": 11,
+            "description": "The game's marketing plan and community-building strategy.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "e2c874fc-4388-4c2a-a57d-285ea804cdc6",
+                    "title": "Target Market",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Hangi pazarda rekabet edeceksiniz?",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "f6157a8e-1c5f-4564-bdf8-9cd9d798af1f",
+                    "title": "Marketing Channels",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Steam, social media, influencers, press.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "8ec24141-31b8-442f-9e4c-46710afdc556",
+                    "title": "Community Management",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Community plans for Discord, Reddit, etc.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "fcf9c387-7d71-4f09-a93d-fb5af58d839c",
+            "title": "Project Timeline",
+            "level": 1,
+            "order": 12,
+            "description": "Timeline and milestones for the development process.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "b718ea8a-ef71-4da9-bd7d-8f626ec79fae",
+                    "title": "Development Phases",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Pre-production, Production, Polish, Launch.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "c967e8b1-54da-4aef-a377-b3d861d8fad7",
+                    "title": "Milestones",
+                    "level": 2,
+                    "order": 2,
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "28d12df8-ba68-4323-9900-d3544e9002fe",
+                    "title": "Launch Date",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Target release date.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "09444803-3fda-4696-818f-5ee4a3d7af0a",
+            "title": "Team and Resources",
+            "level": 1,
+            "order": 13,
+            "description": "Team structure, roles, and budget planning.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "affa8912-fa31-4e27-b98e-6978de15ea39",
+                    "title": "Team Structure",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Team members and roles.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "f8fcd587-3cfb-41d6-ab0f-44ac7c751ffe",
+                    "title": "External Resources",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Freelancer and outsourcing plans.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "5722549b-fd55-4335-9249-5b8f64379a0a",
+                    "title": "Budget Plan",
+                    "level": 2,
+                    "order": 3,
+                    "description": "Estimated budget breakdown.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "b7b5ef93-840f-4031-a180-518f5ab3801e",
+            "title": "Risk Analysis",
+            "level": 1,
+            "order": 14,
+            "description": "Risks the project may face and the mitigation plans.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "2d7660a1-31e3-4fd3-a287-32e2ce309901",
+                    "title": "Teknik Riskler",
+                    "level": 2,
+                    "order": 1,
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "4e46b057-18bc-405b-a1bc-33c5ab4b3d69",
+                    "title": "Market Risks",
+                    "level": 2,
+                    "order": 2,
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "c57ac679-caaa-479d-a2a5-6050d2755a58",
+                    "title": "Risk Mitigation Plan",
+                    "level": 2,
+                    "order": 3,
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "62648daa-0ac6-44b2-8afd-a07810bccafd",
+            "title": "Accessibility",
+            "level": 1,
+            "order": 15,
+            "description": "Accessibility features for players with different needs.",
+            "suggestedAnswers": [
+                "Colorblind support",
+                "Subtitle size setting",
+                "Control remapping",
+                "Zorluk seviyeleri"
+            ],
+            "children": [],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "9ca2401e-836f-42fb-9308-685aa68949a9",
+            "title": "Localization",
+            "level": 1,
+            "order": 16,
+            "description": "Languages the game will support and the localization plan.",
+            "suggestedAnswers": [
+                "English",
+                "Turkish",
+                "Almanca",
+                "Japonca",
+                "Chinese (Simplified)"
+            ],
+            "children": [],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "60d83e3f-86d4-4165-8af8-6478a4c5eb3b",
+            "title": "Legal and Age Ratings",
+            "level": 1,
+            "order": 17,
+            "description": "Ratings such as PEGI and ESRB, and other legal requirements.",
+            "suggestedAnswers": [
+                "PEGI 12",
+                "PEGI 16",
+                "ESRB T (Teen)",
+                "ESRB M (Mature)"
+            ],
+            "children": [],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        },
+        {
+            "id": "2ff04078-e542-4064-87c3-09697334f9c4",
+            "title": "References and Inspirations",
+            "level": 1,
+            "order": 18,
+            "description": "Other games, films, and books that inspired your game.",
+            "suggestedAnswers": [],
+            "children": [
+                {
+                    "id": "9ba7b528-5867-455f-b218-30c4d4d1fba6",
+                    "title": "Game References",
+                    "level": 2,
+                    "order": 1,
+                    "description": "Games you took inspiration from, and which aspects.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                },
+                {
+                    "id": "1053f243-d58d-4c79-bdb6-2472c23f5bff",
+                    "title": "Other Media",
+                    "level": 2,
+                    "order": 2,
+                    "description": "Inspiration sources such as films, books, anime, etc.",
+                    "isExpanded": false,
+                    "content": "",
+                    "isCustom": false
+                }
+            ],
+            "isExpanded": false,
+            "content": "",
+            "isCustom": false
+        }
+    ]
+}
