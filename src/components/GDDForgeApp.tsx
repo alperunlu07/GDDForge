@@ -145,9 +145,17 @@ export default function GDDForgeApp() {
     );
 
     // Chip click
+    // Chip click
     const handleChipClick = useCallback(
         (nodeId: string, text: string) => {
             if (!project) return;
+
+            // Clicking a suggested answer updates markdown. CodeMirror may emit transient
+            // scroll/active-section events during re-render, which can override the tree
+            // selection and jump to the first heading. Suppress editor-driven selection
+            // briefly to keep the user's context stable.
+            suppressEditorSelectionUntilRef.current = Date.now() + 1500;
+
             const node = findNodeById(project.nodes, nodeId);
             if (!node) return;
             const currentContent = node.content || "";
